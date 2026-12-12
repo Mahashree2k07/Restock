@@ -1,0 +1,2353 @@
+item,category,unit,shelf_days,perishable,date,dow,dom,festival,sold
+Milk 500ml,Dairy,pkt,2,1,2026-09-20,6,20,0,35
+Milk 500ml,Dairy,pkt,2,1,2026-09-21,0,21,0,28
+Milk 500ml,Dairy,pkt,2,1,2026-09-22,1,22,0,22
+Milk 500ml,Dairy,pkt,2,1,2026-09-23,2,23,0,21
+Milk 500ml,Dairy,pkt,2,1,2026-09-24,3,24,0,23
+Milk 500ml,Dairy,pkt,2,1,2026-09-25,4,25,0,22
+Milk 500ml,Dairy,pkt,2,1,2026-09-26,5,26,0,35
+Milk 500ml,Dairy,pkt,2,1,2026-09-27,6,27,0,48
+Milk 500ml,Dairy,pkt,2,1,2026-09-28,0,28,0,28
+Milk 500ml,Dairy,pkt,2,1,2026-09-29,1,29,0,24
+Milk 500ml,Dairy,pkt,2,1,2026-09-30,2,30,0,29
+Milk 500ml,Dairy,pkt,2,1,2026-10-01,3,1,0,32
+Milk 500ml,Dairy,pkt,2,1,2026-10-02,4,2,0,33
+Milk 500ml,Dairy,pkt,2,1,2026-10-03,5,3,0,32
+Milk 500ml,Dairy,pkt,2,1,2026-10-04,6,4,0,42
+Milk 500ml,Dairy,pkt,2,1,2026-10-05,0,5,0,36
+Milk 500ml,Dairy,pkt,2,1,2026-10-06,1,6,0,18
+Milk 500ml,Dairy,pkt,2,1,2026-10-07,2,7,0,22
+Milk 500ml,Dairy,pkt,2,1,2026-10-08,3,8,0,17
+Milk 500ml,Dairy,pkt,2,1,2026-10-09,4,9,0,21
+Milk 500ml,Dairy,pkt,2,1,2026-10-10,5,10,0,22
+Milk 500ml,Dairy,pkt,2,1,2026-10-11,6,11,0,33
+Milk 500ml,Dairy,pkt,2,1,2026-10-12,0,12,0,21
+Milk 500ml,Dairy,pkt,2,1,2026-10-13,1,13,0,24
+Milk 500ml,Dairy,pkt,2,1,2026-10-14,2,14,0,25
+Milk 500ml,Dairy,pkt,2,1,2026-10-15,3,15,0,24
+Milk 500ml,Dairy,pkt,2,1,2026-10-16,4,16,0,16
+Milk 500ml,Dairy,pkt,2,1,2026-10-17,5,17,0,28
+Milk 500ml,Dairy,pkt,2,1,2026-10-18,6,18,0,35
+Milk 500ml,Dairy,pkt,2,1,2026-10-19,0,19,0,27
+Milk 500ml,Dairy,pkt,2,1,2026-10-20,1,20,1,18
+Milk 500ml,Dairy,pkt,2,1,2026-10-21,2,21,1,23
+Milk 500ml,Dairy,pkt,2,1,2026-10-22,3,22,0,21
+Milk 500ml,Dairy,pkt,2,1,2026-10-23,4,23,0,23
+Milk 500ml,Dairy,pkt,2,1,2026-10-24,5,24,0,36
+Milk 500ml,Dairy,pkt,2,1,2026-10-25,6,25,0,30
+Milk 500ml,Dairy,pkt,2,1,2026-10-26,0,26,0,30
+Milk 500ml,Dairy,pkt,2,1,2026-10-27,1,27,0,30
+Milk 500ml,Dairy,pkt,2,1,2026-10-28,2,28,0,25
+Milk 500ml,Dairy,pkt,2,1,2026-10-29,3,29,0,28
+Milk 500ml,Dairy,pkt,2,1,2026-10-30,4,30,0,31
+Milk 500ml,Dairy,pkt,2,1,2026-10-31,5,31,0,35
+Milk 500ml,Dairy,pkt,2,1,2026-11-01,6,1,0,34
+Milk 500ml,Dairy,pkt,2,1,2026-11-02,0,2,0,33
+Milk 500ml,Dairy,pkt,2,1,2026-11-03,1,3,0,35
+Milk 500ml,Dairy,pkt,2,1,2026-11-04,2,4,0,22
+Milk 500ml,Dairy,pkt,2,1,2026-11-05,3,5,0,34
+Milk 500ml,Dairy,pkt,2,1,2026-11-06,4,6,0,27
+Milk 500ml,Dairy,pkt,2,1,2026-11-07,5,7,0,28
+Milk 500ml,Dairy,pkt,2,1,2026-11-08,6,8,1,48
+Milk 500ml,Dairy,pkt,2,1,2026-11-09,0,9,1,31
+Milk 500ml,Dairy,pkt,2,1,2026-11-10,1,10,0,19
+Milk 500ml,Dairy,pkt,2,1,2026-11-11,2,11,0,24
+Milk 500ml,Dairy,pkt,2,1,2026-11-12,3,12,0,27
+Milk 500ml,Dairy,pkt,2,1,2026-11-13,4,13,0,26
+Milk 500ml,Dairy,pkt,2,1,2026-11-14,5,14,0,34
+Milk 500ml,Dairy,pkt,2,1,2026-11-15,6,15,0,34
+Milk 500ml,Dairy,pkt,2,1,2026-11-16,0,16,0,30
+Milk 500ml,Dairy,pkt,2,1,2026-11-17,1,17,0,29
+Milk 500ml,Dairy,pkt,2,1,2026-11-18,2,18,0,21
+Milk 500ml,Dairy,pkt,2,1,2026-11-19,3,19,0,25
+Milk 500ml,Dairy,pkt,2,1,2026-11-20,4,20,0,25
+Milk 500ml,Dairy,pkt,2,1,2026-11-21,5,21,0,31
+Milk 500ml,Dairy,pkt,2,1,2026-11-22,6,22,0,28
+Milk 500ml,Dairy,pkt,2,1,2026-11-23,0,23,0,24
+Milk 500ml,Dairy,pkt,2,1,2026-11-24,1,24,0,23
+Milk 500ml,Dairy,pkt,2,1,2026-11-25,2,25,0,27
+Milk 500ml,Dairy,pkt,2,1,2026-11-26,3,26,0,33
+Milk 500ml,Dairy,pkt,2,1,2026-11-27,4,27,0,24
+Milk 500ml,Dairy,pkt,2,1,2026-11-28,5,28,0,31
+Milk 500ml,Dairy,pkt,2,1,2026-11-29,6,29,0,44
+Milk 500ml,Dairy,pkt,2,1,2026-11-30,0,30,0,21
+Milk 500ml,Dairy,pkt,2,1,2026-12-01,1,1,0,26
+Milk 500ml,Dairy,pkt,2,1,2026-12-02,2,2,0,29
+Milk 500ml,Dairy,pkt,2,1,2026-12-03,3,3,0,36
+Milk 500ml,Dairy,pkt,2,1,2026-12-04,4,4,0,36
+Milk 500ml,Dairy,pkt,2,1,2026-12-05,5,5,0,36
+Milk 500ml,Dairy,pkt,2,1,2026-12-06,6,6,0,33
+Milk 500ml,Dairy,pkt,2,1,2026-12-07,0,7,0,26
+Milk 500ml,Dairy,pkt,2,1,2026-12-08,1,8,0,29
+Milk 500ml,Dairy,pkt,2,1,2026-12-09,2,9,0,22
+Milk 500ml,Dairy,pkt,2,1,2026-12-10,3,10,0,23
+Milk 500ml,Dairy,pkt,2,1,2026-12-11,4,11,0,28
+Milk 500ml,Dairy,pkt,2,1,2026-12-12,5,12,0,30
+Curd 200g,Dairy,pkt,5,1,2026-09-20,6,20,0,14
+Curd 200g,Dairy,pkt,5,1,2026-09-21,0,21,0,9
+Curd 200g,Dairy,pkt,5,1,2026-09-22,1,22,0,10
+Curd 200g,Dairy,pkt,5,1,2026-09-23,2,23,0,9
+Curd 200g,Dairy,pkt,5,1,2026-09-24,3,24,0,12
+Curd 200g,Dairy,pkt,5,1,2026-09-25,4,25,0,12
+Curd 200g,Dairy,pkt,5,1,2026-09-26,5,26,0,15
+Curd 200g,Dairy,pkt,5,1,2026-09-27,6,27,0,18
+Curd 200g,Dairy,pkt,5,1,2026-09-28,0,28,0,12
+Curd 200g,Dairy,pkt,5,1,2026-09-29,1,29,0,13
+Curd 200g,Dairy,pkt,5,1,2026-09-30,2,30,0,12
+Curd 200g,Dairy,pkt,5,1,2026-10-01,3,1,0,14
+Curd 200g,Dairy,pkt,5,1,2026-10-02,4,2,0,11
+Curd 200g,Dairy,pkt,5,1,2026-10-03,5,3,0,17
+Curd 200g,Dairy,pkt,5,1,2026-10-04,6,4,0,13
+Curd 200g,Dairy,pkt,5,1,2026-10-05,0,5,0,9
+Curd 200g,Dairy,pkt,5,1,2026-10-06,1,6,0,9
+Curd 200g,Dairy,pkt,5,1,2026-10-07,2,7,0,9
+Curd 200g,Dairy,pkt,5,1,2026-10-08,3,8,0,11
+Curd 200g,Dairy,pkt,5,1,2026-10-09,4,9,0,15
+Curd 200g,Dairy,pkt,5,1,2026-10-10,5,10,0,11
+Curd 200g,Dairy,pkt,5,1,2026-10-11,6,11,0,13
+Curd 200g,Dairy,pkt,5,1,2026-10-12,0,12,0,12
+Curd 200g,Dairy,pkt,5,1,2026-10-13,1,13,0,11
+Curd 200g,Dairy,pkt,5,1,2026-10-14,2,14,0,10
+Curd 200g,Dairy,pkt,5,1,2026-10-15,3,15,0,10
+Curd 200g,Dairy,pkt,5,1,2026-10-16,4,16,0,13
+Curd 200g,Dairy,pkt,5,1,2026-10-17,5,17,0,14
+Curd 200g,Dairy,pkt,5,1,2026-10-18,6,18,0,12
+Curd 200g,Dairy,pkt,5,1,2026-10-19,0,19,0,11
+Curd 200g,Dairy,pkt,5,1,2026-10-20,1,20,1,11
+Curd 200g,Dairy,pkt,5,1,2026-10-21,2,21,1,9
+Curd 200g,Dairy,pkt,5,1,2026-10-22,3,22,0,11
+Curd 200g,Dairy,pkt,5,1,2026-10-23,4,23,0,10
+Curd 200g,Dairy,pkt,5,1,2026-10-24,5,24,0,15
+Curd 200g,Dairy,pkt,5,1,2026-10-25,6,25,0,15
+Curd 200g,Dairy,pkt,5,1,2026-10-26,0,26,0,13
+Curd 200g,Dairy,pkt,5,1,2026-10-27,1,27,0,10
+Curd 200g,Dairy,pkt,5,1,2026-10-28,2,28,0,11
+Curd 200g,Dairy,pkt,5,1,2026-10-29,3,29,0,8
+Curd 200g,Dairy,pkt,5,1,2026-10-30,4,30,0,11
+Curd 200g,Dairy,pkt,5,1,2026-10-31,5,31,0,15
+Curd 200g,Dairy,pkt,5,1,2026-11-01,6,1,0,12
+Curd 200g,Dairy,pkt,5,1,2026-11-02,0,2,0,16
+Curd 200g,Dairy,pkt,5,1,2026-11-03,1,3,0,9
+Curd 200g,Dairy,pkt,5,1,2026-11-04,2,4,0,14
+Curd 200g,Dairy,pkt,5,1,2026-11-05,3,5,0,11
+Curd 200g,Dairy,pkt,5,1,2026-11-06,4,6,0,13
+Curd 200g,Dairy,pkt,5,1,2026-11-07,5,7,0,13
+Curd 200g,Dairy,pkt,5,1,2026-11-08,6,8,1,12
+Curd 200g,Dairy,pkt,5,1,2026-11-09,0,9,1,15
+Curd 200g,Dairy,pkt,5,1,2026-11-10,1,10,0,12
+Curd 200g,Dairy,pkt,5,1,2026-11-11,2,11,0,10
+Curd 200g,Dairy,pkt,5,1,2026-11-12,3,12,0,10
+Curd 200g,Dairy,pkt,5,1,2026-11-13,4,13,0,11
+Curd 200g,Dairy,pkt,5,1,2026-11-14,5,14,0,11
+Curd 200g,Dairy,pkt,5,1,2026-11-15,6,15,0,17
+Curd 200g,Dairy,pkt,5,1,2026-11-16,0,16,0,10
+Curd 200g,Dairy,pkt,5,1,2026-11-17,1,17,0,10
+Curd 200g,Dairy,pkt,5,1,2026-11-18,2,18,0,9
+Curd 200g,Dairy,pkt,5,1,2026-11-19,3,19,0,9
+Curd 200g,Dairy,pkt,5,1,2026-11-20,4,20,0,9
+Curd 200g,Dairy,pkt,5,1,2026-11-21,5,21,0,15
+Curd 200g,Dairy,pkt,5,1,2026-11-22,6,22,0,14
+Curd 200g,Dairy,pkt,5,1,2026-11-23,0,23,0,13
+Curd 200g,Dairy,pkt,5,1,2026-11-24,1,24,0,10
+Curd 200g,Dairy,pkt,5,1,2026-11-25,2,25,0,9
+Curd 200g,Dairy,pkt,5,1,2026-11-26,3,26,0,11
+Curd 200g,Dairy,pkt,5,1,2026-11-27,4,27,0,12
+Curd 200g,Dairy,pkt,5,1,2026-11-28,5,28,0,15
+Curd 200g,Dairy,pkt,5,1,2026-11-29,6,29,0,15
+Curd 200g,Dairy,pkt,5,1,2026-11-30,0,30,0,12
+Curd 200g,Dairy,pkt,5,1,2026-12-01,1,1,0,9
+Curd 200g,Dairy,pkt,5,1,2026-12-02,2,2,0,11
+Curd 200g,Dairy,pkt,5,1,2026-12-03,3,3,0,16
+Curd 200g,Dairy,pkt,5,1,2026-12-04,4,4,0,12
+Curd 200g,Dairy,pkt,5,1,2026-12-05,5,5,0,13
+Curd 200g,Dairy,pkt,5,1,2026-12-06,6,6,0,15
+Curd 200g,Dairy,pkt,5,1,2026-12-07,0,7,0,14
+Curd 200g,Dairy,pkt,5,1,2026-12-08,1,8,0,8
+Curd 200g,Dairy,pkt,5,1,2026-12-09,2,9,0,10
+Curd 200g,Dairy,pkt,5,1,2026-12-10,3,10,0,9
+Curd 200g,Dairy,pkt,5,1,2026-12-11,4,11,0,8
+Curd 200g,Dairy,pkt,5,1,2026-12-12,5,12,0,14
+Paneer 200g,Dairy,pkt,4,1,2026-09-20,6,20,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-09-21,0,21,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-09-22,1,22,0,3
+Paneer 200g,Dairy,pkt,4,1,2026-09-23,2,23,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-09-24,3,24,0,3
+Paneer 200g,Dairy,pkt,4,1,2026-09-25,4,25,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-09-26,5,26,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-09-27,6,27,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-09-28,0,28,0,6
+Paneer 200g,Dairy,pkt,4,1,2026-09-29,1,29,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-09-30,2,30,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-10-01,3,1,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-10-02,4,2,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-10-03,5,3,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-10-04,6,4,0,7
+Paneer 200g,Dairy,pkt,4,1,2026-10-05,0,5,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-10-06,1,6,0,3
+Paneer 200g,Dairy,pkt,4,1,2026-10-07,2,7,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-10-08,3,8,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-10-09,4,9,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-10-10,5,10,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-10-11,6,11,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-10-12,0,12,0,3
+Paneer 200g,Dairy,pkt,4,1,2026-10-13,1,13,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-10-14,2,14,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-10-15,3,15,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-10-16,4,16,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-10-17,5,17,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-10-18,6,18,0,6
+Paneer 200g,Dairy,pkt,4,1,2026-10-19,0,19,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-10-20,1,20,1,4
+Paneer 200g,Dairy,pkt,4,1,2026-10-21,2,21,1,6
+Paneer 200g,Dairy,pkt,4,1,2026-10-22,3,22,0,3
+Paneer 200g,Dairy,pkt,4,1,2026-10-23,4,23,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-10-24,5,24,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-10-25,6,25,0,6
+Paneer 200g,Dairy,pkt,4,1,2026-10-26,0,26,0,6
+Paneer 200g,Dairy,pkt,4,1,2026-10-27,1,27,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-10-28,2,28,0,3
+Paneer 200g,Dairy,pkt,4,1,2026-10-29,3,29,0,3
+Paneer 200g,Dairy,pkt,4,1,2026-10-30,4,30,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-10-31,5,31,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-11-01,6,1,0,7
+Paneer 200g,Dairy,pkt,4,1,2026-11-02,0,2,0,6
+Paneer 200g,Dairy,pkt,4,1,2026-11-03,1,3,0,3
+Paneer 200g,Dairy,pkt,4,1,2026-11-04,2,4,0,3
+Paneer 200g,Dairy,pkt,4,1,2026-11-05,3,5,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-11-06,4,6,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-11-07,5,7,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-11-08,6,8,1,7
+Paneer 200g,Dairy,pkt,4,1,2026-11-09,0,9,1,5
+Paneer 200g,Dairy,pkt,4,1,2026-11-10,1,10,0,3
+Paneer 200g,Dairy,pkt,4,1,2026-11-11,2,11,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-11-12,3,12,0,3
+Paneer 200g,Dairy,pkt,4,1,2026-11-13,4,13,0,3
+Paneer 200g,Dairy,pkt,4,1,2026-11-14,5,14,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-11-15,6,15,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-11-16,0,16,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-11-17,1,17,0,3
+Paneer 200g,Dairy,pkt,4,1,2026-11-18,2,18,0,3
+Paneer 200g,Dairy,pkt,4,1,2026-11-19,3,19,0,3
+Paneer 200g,Dairy,pkt,4,1,2026-11-20,4,20,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-11-21,5,21,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-11-22,6,22,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-11-23,0,23,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-11-24,1,24,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-11-25,2,25,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-11-26,3,26,0,3
+Paneer 200g,Dairy,pkt,4,1,2026-11-27,4,27,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-11-28,5,28,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-11-29,6,29,0,6
+Paneer 200g,Dairy,pkt,4,1,2026-11-30,0,30,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-12-01,1,1,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-12-02,2,2,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-12-03,3,3,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-12-04,4,4,0,5
+Paneer 200g,Dairy,pkt,4,1,2026-12-05,5,5,0,6
+Paneer 200g,Dairy,pkt,4,1,2026-12-06,6,6,0,6
+Paneer 200g,Dairy,pkt,4,1,2026-12-07,0,7,0,4
+Paneer 200g,Dairy,pkt,4,1,2026-12-08,1,8,0,2
+Paneer 200g,Dairy,pkt,4,1,2026-12-09,2,9,0,3
+Paneer 200g,Dairy,pkt,4,1,2026-12-10,3,10,0,3
+Paneer 200g,Dairy,pkt,4,1,2026-12-11,4,11,0,2
+Paneer 200g,Dairy,pkt,4,1,2026-12-12,5,12,0,4
+Butter 100g,Dairy,pkt,30,0,2026-09-20,6,20,0,3
+Butter 100g,Dairy,pkt,30,0,2026-09-21,0,21,0,2
+Butter 100g,Dairy,pkt,30,0,2026-09-22,1,22,0,2
+Butter 100g,Dairy,pkt,30,0,2026-09-23,2,23,0,2
+Butter 100g,Dairy,pkt,30,0,2026-09-24,3,24,0,2
+Butter 100g,Dairy,pkt,30,0,2026-09-25,4,25,0,2
+Butter 100g,Dairy,pkt,30,0,2026-09-26,5,26,0,3
+Butter 100g,Dairy,pkt,30,0,2026-09-27,6,27,0,3
+Butter 100g,Dairy,pkt,30,0,2026-09-28,0,28,0,3
+Butter 100g,Dairy,pkt,30,0,2026-09-29,1,29,0,3
+Butter 100g,Dairy,pkt,30,0,2026-09-30,2,30,0,3
+Butter 100g,Dairy,pkt,30,0,2026-10-01,3,1,0,3
+Butter 100g,Dairy,pkt,30,0,2026-10-02,4,2,0,2
+Butter 100g,Dairy,pkt,30,0,2026-10-03,5,3,0,3
+Butter 100g,Dairy,pkt,30,0,2026-10-04,6,4,0,3
+Butter 100g,Dairy,pkt,30,0,2026-10-05,0,5,0,3
+Butter 100g,Dairy,pkt,30,0,2026-10-06,1,6,0,2
+Butter 100g,Dairy,pkt,30,0,2026-10-07,2,7,0,2
+Butter 100g,Dairy,pkt,30,0,2026-10-08,3,8,0,2
+Butter 100g,Dairy,pkt,30,0,2026-10-09,4,9,0,2
+Butter 100g,Dairy,pkt,30,0,2026-10-10,5,10,0,3
+Butter 100g,Dairy,pkt,30,0,2026-10-11,6,11,0,4
+Butter 100g,Dairy,pkt,30,0,2026-10-12,0,12,0,2
+Butter 100g,Dairy,pkt,30,0,2026-10-13,1,13,0,2
+Butter 100g,Dairy,pkt,30,0,2026-10-14,2,14,0,2
+Butter 100g,Dairy,pkt,30,0,2026-10-15,3,15,0,1
+Butter 100g,Dairy,pkt,30,0,2026-10-16,4,16,0,2
+Butter 100g,Dairy,pkt,30,0,2026-10-17,5,17,0,3
+Butter 100g,Dairy,pkt,30,0,2026-10-18,6,18,0,3
+Butter 100g,Dairy,pkt,30,0,2026-10-19,0,19,0,2
+Butter 100g,Dairy,pkt,30,0,2026-10-20,1,20,1,3
+Butter 100g,Dairy,pkt,30,0,2026-10-21,2,21,1,3
+Butter 100g,Dairy,pkt,30,0,2026-10-22,3,22,0,2
+Butter 100g,Dairy,pkt,30,0,2026-10-23,4,23,0,2
+Butter 100g,Dairy,pkt,30,0,2026-10-24,5,24,0,3
+Butter 100g,Dairy,pkt,30,0,2026-10-25,6,25,0,4
+Butter 100g,Dairy,pkt,30,0,2026-10-26,0,26,0,2
+Butter 100g,Dairy,pkt,30,0,2026-10-27,1,27,0,2
+Butter 100g,Dairy,pkt,30,0,2026-10-28,2,28,0,2
+Butter 100g,Dairy,pkt,30,0,2026-10-29,3,29,0,3
+Butter 100g,Dairy,pkt,30,0,2026-10-30,4,30,0,3
+Butter 100g,Dairy,pkt,30,0,2026-10-31,5,31,0,3
+Butter 100g,Dairy,pkt,30,0,2026-11-01,6,1,0,4
+Butter 100g,Dairy,pkt,30,0,2026-11-02,0,2,0,3
+Butter 100g,Dairy,pkt,30,0,2026-11-03,1,3,0,3
+Butter 100g,Dairy,pkt,30,0,2026-11-04,2,4,0,2
+Butter 100g,Dairy,pkt,30,0,2026-11-05,3,5,0,2
+Butter 100g,Dairy,pkt,30,0,2026-11-06,4,6,0,2
+Butter 100g,Dairy,pkt,30,0,2026-11-07,5,7,0,3
+Butter 100g,Dairy,pkt,30,0,2026-11-08,6,8,1,4
+Butter 100g,Dairy,pkt,30,0,2026-11-09,0,9,1,3
+Butter 100g,Dairy,pkt,30,0,2026-11-10,1,10,0,2
+Butter 100g,Dairy,pkt,30,0,2026-11-11,2,11,0,2
+Butter 100g,Dairy,pkt,30,0,2026-11-12,3,12,0,3
+Butter 100g,Dairy,pkt,30,0,2026-11-13,4,13,0,2
+Butter 100g,Dairy,pkt,30,0,2026-11-14,5,14,0,3
+Butter 100g,Dairy,pkt,30,0,2026-11-15,6,15,0,3
+Butter 100g,Dairy,pkt,30,0,2026-11-16,0,16,0,2
+Butter 100g,Dairy,pkt,30,0,2026-11-17,1,17,0,2
+Butter 100g,Dairy,pkt,30,0,2026-11-18,2,18,0,2
+Butter 100g,Dairy,pkt,30,0,2026-11-19,3,19,0,2
+Butter 100g,Dairy,pkt,30,0,2026-11-20,4,20,0,2
+Butter 100g,Dairy,pkt,30,0,2026-11-21,5,21,0,2
+Butter 100g,Dairy,pkt,30,0,2026-11-22,6,22,0,3
+Butter 100g,Dairy,pkt,30,0,2026-11-23,0,23,0,2
+Butter 100g,Dairy,pkt,30,0,2026-11-24,1,24,0,2
+Butter 100g,Dairy,pkt,30,0,2026-11-25,2,25,0,2
+Butter 100g,Dairy,pkt,30,0,2026-11-26,3,26,0,3
+Butter 100g,Dairy,pkt,30,0,2026-11-27,4,27,0,2
+Butter 100g,Dairy,pkt,30,0,2026-11-28,5,28,0,3
+Butter 100g,Dairy,pkt,30,0,2026-11-29,6,29,0,4
+Butter 100g,Dairy,pkt,30,0,2026-11-30,0,30,0,2
+Butter 100g,Dairy,pkt,30,0,2026-12-01,1,1,0,2
+Butter 100g,Dairy,pkt,30,0,2026-12-02,2,2,0,3
+Butter 100g,Dairy,pkt,30,0,2026-12-03,3,3,0,3
+Butter 100g,Dairy,pkt,30,0,2026-12-04,4,4,0,2
+Butter 100g,Dairy,pkt,30,0,2026-12-05,5,5,0,3
+Butter 100g,Dairy,pkt,30,0,2026-12-06,6,6,0,4
+Butter 100g,Dairy,pkt,30,0,2026-12-07,0,7,0,2
+Butter 100g,Dairy,pkt,30,0,2026-12-08,1,8,0,2
+Butter 100g,Dairy,pkt,30,0,2026-12-09,2,9,0,2
+Butter 100g,Dairy,pkt,30,0,2026-12-10,3,10,0,2
+Butter 100g,Dairy,pkt,30,0,2026-12-11,4,11,0,2
+Butter 100g,Dairy,pkt,30,0,2026-12-12,5,12,0,2
+Bread 400g,Bakery,loaf,3,1,2026-09-20,6,20,0,21
+Bread 400g,Bakery,loaf,3,1,2026-09-21,0,21,0,11
+Bread 400g,Bakery,loaf,3,1,2026-09-22,1,22,0,14
+Bread 400g,Bakery,loaf,3,1,2026-09-23,2,23,0,15
+Bread 400g,Bakery,loaf,3,1,2026-09-24,3,24,0,13
+Bread 400g,Bakery,loaf,3,1,2026-09-25,4,25,0,14
+Bread 400g,Bakery,loaf,3,1,2026-09-26,5,26,0,23
+Bread 400g,Bakery,loaf,3,1,2026-09-27,6,27,0,19
+Bread 400g,Bakery,loaf,3,1,2026-09-28,0,28,0,14
+Bread 400g,Bakery,loaf,3,1,2026-09-29,1,29,0,10
+Bread 400g,Bakery,loaf,3,1,2026-09-30,2,30,0,14
+Bread 400g,Bakery,loaf,3,1,2026-10-01,3,1,0,19
+Bread 400g,Bakery,loaf,3,1,2026-10-02,4,2,0,19
+Bread 400g,Bakery,loaf,3,1,2026-10-03,5,3,0,16
+Bread 400g,Bakery,loaf,3,1,2026-10-04,6,4,0,18
+Bread 400g,Bakery,loaf,3,1,2026-10-05,0,5,0,15
+Bread 400g,Bakery,loaf,3,1,2026-10-06,1,6,0,12
+Bread 400g,Bakery,loaf,3,1,2026-10-07,2,7,0,12
+Bread 400g,Bakery,loaf,3,1,2026-10-08,3,8,0,13
+Bread 400g,Bakery,loaf,3,1,2026-10-09,4,9,0,14
+Bread 400g,Bakery,loaf,3,1,2026-10-10,5,10,0,14
+Bread 400g,Bakery,loaf,3,1,2026-10-11,6,11,0,17
+Bread 400g,Bakery,loaf,3,1,2026-10-12,0,12,0,14
+Bread 400g,Bakery,loaf,3,1,2026-10-13,1,13,0,12
+Bread 400g,Bakery,loaf,3,1,2026-10-14,2,14,0,13
+Bread 400g,Bakery,loaf,3,1,2026-10-15,3,15,0,16
+Bread 400g,Bakery,loaf,3,1,2026-10-16,4,16,0,15
+Bread 400g,Bakery,loaf,3,1,2026-10-17,5,17,0,15
+Bread 400g,Bakery,loaf,3,1,2026-10-18,6,18,0,13
+Bread 400g,Bakery,loaf,3,1,2026-10-19,0,19,0,14
+Bread 400g,Bakery,loaf,3,1,2026-10-20,1,20,1,8
+Bread 400g,Bakery,loaf,3,1,2026-10-21,2,21,1,10
+Bread 400g,Bakery,loaf,3,1,2026-10-22,3,22,0,14
+Bread 400g,Bakery,loaf,3,1,2026-10-23,4,23,0,15
+Bread 400g,Bakery,loaf,3,1,2026-10-24,5,24,0,15
+Bread 400g,Bakery,loaf,3,1,2026-10-25,6,25,0,12
+Bread 400g,Bakery,loaf,3,1,2026-10-26,0,26,0,14
+Bread 400g,Bakery,loaf,3,1,2026-10-27,1,27,0,12
+Bread 400g,Bakery,loaf,3,1,2026-10-28,2,28,0,15
+Bread 400g,Bakery,loaf,3,1,2026-10-29,3,29,0,19
+Bread 400g,Bakery,loaf,3,1,2026-10-30,4,30,0,16
+Bread 400g,Bakery,loaf,3,1,2026-10-31,5,31,0,15
+Bread 400g,Bakery,loaf,3,1,2026-11-01,6,1,0,17
+Bread 400g,Bakery,loaf,3,1,2026-11-02,0,2,0,16
+Bread 400g,Bakery,loaf,3,1,2026-11-03,1,3,0,14
+Bread 400g,Bakery,loaf,3,1,2026-11-04,2,4,0,12
+Bread 400g,Bakery,loaf,3,1,2026-11-05,3,5,0,15
+Bread 400g,Bakery,loaf,3,1,2026-11-06,4,6,0,11
+Bread 400g,Bakery,loaf,3,1,2026-11-07,5,7,0,18
+Bread 400g,Bakery,loaf,3,1,2026-11-08,6,8,1,21
+Bread 400g,Bakery,loaf,3,1,2026-11-09,0,9,1,16
+Bread 400g,Bakery,loaf,3,1,2026-11-10,1,10,0,11
+Bread 400g,Bakery,loaf,3,1,2026-11-11,2,11,0,13
+Bread 400g,Bakery,loaf,3,1,2026-11-12,3,12,0,12
+Bread 400g,Bakery,loaf,3,1,2026-11-13,4,13,0,12
+Bread 400g,Bakery,loaf,3,1,2026-11-14,5,14,0,14
+Bread 400g,Bakery,loaf,3,1,2026-11-15,6,15,0,14
+Bread 400g,Bakery,loaf,3,1,2026-11-16,0,16,0,10
+Bread 400g,Bakery,loaf,3,1,2026-11-17,1,17,0,13
+Bread 400g,Bakery,loaf,3,1,2026-11-18,2,18,0,12
+Bread 400g,Bakery,loaf,3,1,2026-11-19,3,19,0,13
+Bread 400g,Bakery,loaf,3,1,2026-11-20,4,20,0,15
+Bread 400g,Bakery,loaf,3,1,2026-11-21,5,21,0,11
+Bread 400g,Bakery,loaf,3,1,2026-11-22,6,22,0,15
+Bread 400g,Bakery,loaf,3,1,2026-11-23,0,23,0,14
+Bread 400g,Bakery,loaf,3,1,2026-11-24,1,24,0,12
+Bread 400g,Bakery,loaf,3,1,2026-11-25,2,25,0,11
+Bread 400g,Bakery,loaf,3,1,2026-11-26,3,26,0,16
+Bread 400g,Bakery,loaf,3,1,2026-11-27,4,27,0,16
+Bread 400g,Bakery,loaf,3,1,2026-11-28,5,28,0,14
+Bread 400g,Bakery,loaf,3,1,2026-11-29,6,29,0,17
+Bread 400g,Bakery,loaf,3,1,2026-11-30,0,30,0,17
+Bread 400g,Bakery,loaf,3,1,2026-12-01,1,1,0,15
+Bread 400g,Bakery,loaf,3,1,2026-12-02,2,2,0,10
+Bread 400g,Bakery,loaf,3,1,2026-12-03,3,3,0,18
+Bread 400g,Bakery,loaf,3,1,2026-12-04,4,4,0,18
+Bread 400g,Bakery,loaf,3,1,2026-12-05,5,5,0,23
+Bread 400g,Bakery,loaf,3,1,2026-12-06,6,6,0,16
+Bread 400g,Bakery,loaf,3,1,2026-12-07,0,7,0,13
+Bread 400g,Bakery,loaf,3,1,2026-12-08,1,8,0,10
+Bread 400g,Bakery,loaf,3,1,2026-12-09,2,9,0,17
+Bread 400g,Bakery,loaf,3,1,2026-12-10,3,10,0,12
+Bread 400g,Bakery,loaf,3,1,2026-12-11,4,11,0,17
+Bread 400g,Bakery,loaf,3,1,2026-12-12,5,12,0,14
+Bun pack,Bakery,pkt,2,1,2026-09-20,6,20,0,10
+Bun pack,Bakery,pkt,2,1,2026-09-21,0,21,0,5
+Bun pack,Bakery,pkt,2,1,2026-09-22,1,22,0,6
+Bun pack,Bakery,pkt,2,1,2026-09-23,2,23,0,7
+Bun pack,Bakery,pkt,2,1,2026-09-24,3,24,0,5
+Bun pack,Bakery,pkt,2,1,2026-09-25,4,25,0,8
+Bun pack,Bakery,pkt,2,1,2026-09-26,5,26,0,10
+Bun pack,Bakery,pkt,2,1,2026-09-27,6,27,0,9
+Bun pack,Bakery,pkt,2,1,2026-09-28,0,28,0,8
+Bun pack,Bakery,pkt,2,1,2026-09-29,1,29,0,7
+Bun pack,Bakery,pkt,2,1,2026-09-30,2,30,0,7
+Bun pack,Bakery,pkt,2,1,2026-10-01,3,1,0,7
+Bun pack,Bakery,pkt,2,1,2026-10-02,4,2,0,8
+Bun pack,Bakery,pkt,2,1,2026-10-03,5,3,0,10
+Bun pack,Bakery,pkt,2,1,2026-10-04,6,4,0,10
+Bun pack,Bakery,pkt,2,1,2026-10-05,0,5,0,7
+Bun pack,Bakery,pkt,2,1,2026-10-06,1,6,0,6
+Bun pack,Bakery,pkt,2,1,2026-10-07,2,7,0,7
+Bun pack,Bakery,pkt,2,1,2026-10-08,3,8,0,5
+Bun pack,Bakery,pkt,2,1,2026-10-09,4,9,0,7
+Bun pack,Bakery,pkt,2,1,2026-10-10,5,10,0,7
+Bun pack,Bakery,pkt,2,1,2026-10-11,6,11,0,8
+Bun pack,Bakery,pkt,2,1,2026-10-12,0,12,0,8
+Bun pack,Bakery,pkt,2,1,2026-10-13,1,13,0,6
+Bun pack,Bakery,pkt,2,1,2026-10-14,2,14,0,8
+Bun pack,Bakery,pkt,2,1,2026-10-15,3,15,0,6
+Bun pack,Bakery,pkt,2,1,2026-10-16,4,16,0,8
+Bun pack,Bakery,pkt,2,1,2026-10-17,5,17,0,8
+Bun pack,Bakery,pkt,2,1,2026-10-18,6,18,0,8
+Bun pack,Bakery,pkt,2,1,2026-10-19,0,19,0,8
+Bun pack,Bakery,pkt,2,1,2026-10-20,1,20,1,6
+Bun pack,Bakery,pkt,2,1,2026-10-21,2,21,1,7
+Bun pack,Bakery,pkt,2,1,2026-10-22,3,22,0,7
+Bun pack,Bakery,pkt,2,1,2026-10-23,4,23,0,6
+Bun pack,Bakery,pkt,2,1,2026-10-24,5,24,0,8
+Bun pack,Bakery,pkt,2,1,2026-10-25,6,25,0,9
+Bun pack,Bakery,pkt,2,1,2026-10-26,0,26,0,9
+Bun pack,Bakery,pkt,2,1,2026-10-27,1,27,0,6
+Bun pack,Bakery,pkt,2,1,2026-10-28,2,28,0,7
+Bun pack,Bakery,pkt,2,1,2026-10-29,3,29,0,5
+Bun pack,Bakery,pkt,2,1,2026-10-30,4,30,0,9
+Bun pack,Bakery,pkt,2,1,2026-10-31,5,31,0,8
+Bun pack,Bakery,pkt,2,1,2026-11-01,6,1,0,8
+Bun pack,Bakery,pkt,2,1,2026-11-02,0,2,0,9
+Bun pack,Bakery,pkt,2,1,2026-11-03,1,3,0,9
+Bun pack,Bakery,pkt,2,1,2026-11-04,2,4,0,6
+Bun pack,Bakery,pkt,2,1,2026-11-05,3,5,0,7
+Bun pack,Bakery,pkt,2,1,2026-11-06,4,6,0,6
+Bun pack,Bakery,pkt,2,1,2026-11-07,5,7,0,7
+Bun pack,Bakery,pkt,2,1,2026-11-08,6,8,1,10
+Bun pack,Bakery,pkt,2,1,2026-11-09,0,9,1,6
+Bun pack,Bakery,pkt,2,1,2026-11-10,1,10,0,6
+Bun pack,Bakery,pkt,2,1,2026-11-11,2,11,0,7
+Bun pack,Bakery,pkt,2,1,2026-11-12,3,12,0,6
+Bun pack,Bakery,pkt,2,1,2026-11-13,4,13,0,8
+Bun pack,Bakery,pkt,2,1,2026-11-14,5,14,0,7
+Bun pack,Bakery,pkt,2,1,2026-11-15,6,15,0,8
+Bun pack,Bakery,pkt,2,1,2026-11-16,0,16,0,5
+Bun pack,Bakery,pkt,2,1,2026-11-17,1,17,0,8
+Bun pack,Bakery,pkt,2,1,2026-11-18,2,18,0,6
+Bun pack,Bakery,pkt,2,1,2026-11-19,3,19,0,7
+Bun pack,Bakery,pkt,2,1,2026-11-20,4,20,0,7
+Bun pack,Bakery,pkt,2,1,2026-11-21,5,21,0,8
+Bun pack,Bakery,pkt,2,1,2026-11-22,6,22,0,9
+Bun pack,Bakery,pkt,2,1,2026-11-23,0,23,0,9
+Bun pack,Bakery,pkt,2,1,2026-11-24,1,24,0,5
+Bun pack,Bakery,pkt,2,1,2026-11-25,2,25,0,5
+Bun pack,Bakery,pkt,2,1,2026-11-26,3,26,0,6
+Bun pack,Bakery,pkt,2,1,2026-11-27,4,27,0,6
+Bun pack,Bakery,pkt,2,1,2026-11-28,5,28,0,11
+Bun pack,Bakery,pkt,2,1,2026-11-29,6,29,0,12
+Bun pack,Bakery,pkt,2,1,2026-11-30,0,30,0,7
+Bun pack,Bakery,pkt,2,1,2026-12-01,1,1,0,6
+Bun pack,Bakery,pkt,2,1,2026-12-02,2,2,0,7
+Bun pack,Bakery,pkt,2,1,2026-12-03,3,3,0,10
+Bun pack,Bakery,pkt,2,1,2026-12-04,4,4,0,5
+Bun pack,Bakery,pkt,2,1,2026-12-05,5,5,0,11
+Bun pack,Bakery,pkt,2,1,2026-12-06,6,6,0,8
+Bun pack,Bakery,pkt,2,1,2026-12-07,0,7,0,8
+Bun pack,Bakery,pkt,2,1,2026-12-08,1,8,0,5
+Bun pack,Bakery,pkt,2,1,2026-12-09,2,9,0,6
+Bun pack,Bakery,pkt,2,1,2026-12-10,3,10,0,5
+Bun pack,Bakery,pkt,2,1,2026-12-11,4,11,0,6
+Bun pack,Bakery,pkt,2,1,2026-12-12,5,12,0,10
+Eggs 6s,Dairy,pkt,7,1,2026-09-20,6,20,0,13
+Eggs 6s,Dairy,pkt,7,1,2026-09-21,0,21,0,9
+Eggs 6s,Dairy,pkt,7,1,2026-09-22,1,22,0,7
+Eggs 6s,Dairy,pkt,7,1,2026-09-23,2,23,0,6
+Eggs 6s,Dairy,pkt,7,1,2026-09-24,3,24,0,8
+Eggs 6s,Dairy,pkt,7,1,2026-09-25,4,25,0,9
+Eggs 6s,Dairy,pkt,7,1,2026-09-26,5,26,0,12
+Eggs 6s,Dairy,pkt,7,1,2026-09-27,6,27,0,13
+Eggs 6s,Dairy,pkt,7,1,2026-09-28,0,28,0,9
+Eggs 6s,Dairy,pkt,7,1,2026-09-29,1,29,0,9
+Eggs 6s,Dairy,pkt,7,1,2026-09-30,2,30,0,9
+Eggs 6s,Dairy,pkt,7,1,2026-10-01,3,1,0,13
+Eggs 6s,Dairy,pkt,7,1,2026-10-02,4,2,0,15
+Eggs 6s,Dairy,pkt,7,1,2026-10-03,5,3,0,13
+Eggs 6s,Dairy,pkt,7,1,2026-10-04,6,4,0,13
+Eggs 6s,Dairy,pkt,7,1,2026-10-05,0,5,0,11
+Eggs 6s,Dairy,pkt,7,1,2026-10-06,1,6,0,7
+Eggs 6s,Dairy,pkt,7,1,2026-10-07,2,7,0,7
+Eggs 6s,Dairy,pkt,7,1,2026-10-08,3,8,0,8
+Eggs 6s,Dairy,pkt,7,1,2026-10-09,4,9,0,8
+Eggs 6s,Dairy,pkt,7,1,2026-10-10,5,10,0,12
+Eggs 6s,Dairy,pkt,7,1,2026-10-11,6,11,0,12
+Eggs 6s,Dairy,pkt,7,1,2026-10-12,0,12,0,10
+Eggs 6s,Dairy,pkt,7,1,2026-10-13,1,13,0,8
+Eggs 6s,Dairy,pkt,7,1,2026-10-14,2,14,0,7
+Eggs 6s,Dairy,pkt,7,1,2026-10-15,3,15,0,7
+Eggs 6s,Dairy,pkt,7,1,2026-10-16,4,16,0,9
+Eggs 6s,Dairy,pkt,7,1,2026-10-17,5,17,0,10
+Eggs 6s,Dairy,pkt,7,1,2026-10-18,6,18,0,12
+Eggs 6s,Dairy,pkt,7,1,2026-10-19,0,19,0,9
+Eggs 6s,Dairy,pkt,7,1,2026-10-20,1,20,1,7
+Eggs 6s,Dairy,pkt,7,1,2026-10-21,2,21,1,9
+Eggs 6s,Dairy,pkt,7,1,2026-10-22,3,22,0,7
+Eggs 6s,Dairy,pkt,7,1,2026-10-23,4,23,0,8
+Eggs 6s,Dairy,pkt,7,1,2026-10-24,5,24,0,10
+Eggs 6s,Dairy,pkt,7,1,2026-10-25,6,25,0,8
+Eggs 6s,Dairy,pkt,7,1,2026-10-26,0,26,0,11
+Eggs 6s,Dairy,pkt,7,1,2026-10-27,1,27,0,9
+Eggs 6s,Dairy,pkt,7,1,2026-10-28,2,28,0,9
+Eggs 6s,Dairy,pkt,7,1,2026-10-29,3,29,0,9
+Eggs 6s,Dairy,pkt,7,1,2026-10-30,4,30,0,10
+Eggs 6s,Dairy,pkt,7,1,2026-10-31,5,31,0,10
+Eggs 6s,Dairy,pkt,7,1,2026-11-01,6,1,0,14
+Eggs 6s,Dairy,pkt,7,1,2026-11-02,0,2,0,10
+Eggs 6s,Dairy,pkt,7,1,2026-11-03,1,3,0,10
+Eggs 6s,Dairy,pkt,7,1,2026-11-04,2,4,0,8
+Eggs 6s,Dairy,pkt,7,1,2026-11-05,3,5,0,11
+Eggs 6s,Dairy,pkt,7,1,2026-11-06,4,6,0,9
+Eggs 6s,Dairy,pkt,7,1,2026-11-07,5,7,0,10
+Eggs 6s,Dairy,pkt,7,1,2026-11-08,6,8,1,12
+Eggs 6s,Dairy,pkt,7,1,2026-11-09,0,9,1,11
+Eggs 6s,Dairy,pkt,7,1,2026-11-10,1,10,0,6
+Eggs 6s,Dairy,pkt,7,1,2026-11-11,2,11,0,9
+Eggs 6s,Dairy,pkt,7,1,2026-11-12,3,12,0,9
+Eggs 6s,Dairy,pkt,7,1,2026-11-13,4,13,0,10
+Eggs 6s,Dairy,pkt,7,1,2026-11-14,5,14,0,11
+Eggs 6s,Dairy,pkt,7,1,2026-11-15,6,15,0,11
+Eggs 6s,Dairy,pkt,7,1,2026-11-16,0,16,0,9
+Eggs 6s,Dairy,pkt,7,1,2026-11-17,1,17,0,9
+Eggs 6s,Dairy,pkt,7,1,2026-11-18,2,18,0,9
+Eggs 6s,Dairy,pkt,7,1,2026-11-19,3,19,0,9
+Eggs 6s,Dairy,pkt,7,1,2026-11-20,4,20,0,7
+Eggs 6s,Dairy,pkt,7,1,2026-11-21,5,21,0,11
+Eggs 6s,Dairy,pkt,7,1,2026-11-22,6,22,0,14
+Eggs 6s,Dairy,pkt,7,1,2026-11-23,0,23,0,11
+Eggs 6s,Dairy,pkt,7,1,2026-11-24,1,24,0,8
+Eggs 6s,Dairy,pkt,7,1,2026-11-25,2,25,0,6
+Eggs 6s,Dairy,pkt,7,1,2026-11-26,3,26,0,11
+Eggs 6s,Dairy,pkt,7,1,2026-11-27,4,27,0,10
+Eggs 6s,Dairy,pkt,7,1,2026-11-28,5,28,0,7
+Eggs 6s,Dairy,pkt,7,1,2026-11-29,6,29,0,14
+Eggs 6s,Dairy,pkt,7,1,2026-11-30,0,30,0,8
+Eggs 6s,Dairy,pkt,7,1,2026-12-01,1,1,0,8
+Eggs 6s,Dairy,pkt,7,1,2026-12-02,2,2,0,9
+Eggs 6s,Dairy,pkt,7,1,2026-12-03,3,3,0,13
+Eggs 6s,Dairy,pkt,7,1,2026-12-04,4,4,0,11
+Eggs 6s,Dairy,pkt,7,1,2026-12-05,5,5,0,13
+Eggs 6s,Dairy,pkt,7,1,2026-12-06,6,6,0,15
+Eggs 6s,Dairy,pkt,7,1,2026-12-07,0,7,0,12
+Eggs 6s,Dairy,pkt,7,1,2026-12-08,1,8,0,8
+Eggs 6s,Dairy,pkt,7,1,2026-12-09,2,9,0,8
+Eggs 6s,Dairy,pkt,7,1,2026-12-10,3,10,0,7
+Eggs 6s,Dairy,pkt,7,1,2026-12-11,4,11,0,8
+Eggs 6s,Dairy,pkt,7,1,2026-12-12,5,12,0,11
+Banana 1kg,Produce,kg,3,1,2026-09-20,6,20,0,10
+Banana 1kg,Produce,kg,3,1,2026-09-21,0,21,0,7
+Banana 1kg,Produce,kg,3,1,2026-09-22,1,22,0,7
+Banana 1kg,Produce,kg,3,1,2026-09-23,2,23,0,6
+Banana 1kg,Produce,kg,3,1,2026-09-24,3,24,0,7
+Banana 1kg,Produce,kg,3,1,2026-09-25,4,25,0,8
+Banana 1kg,Produce,kg,3,1,2026-09-26,5,26,0,10
+Banana 1kg,Produce,kg,3,1,2026-09-27,6,27,0,12
+Banana 1kg,Produce,kg,3,1,2026-09-28,0,28,0,9
+Banana 1kg,Produce,kg,3,1,2026-09-29,1,29,0,7
+Banana 1kg,Produce,kg,3,1,2026-09-30,2,30,0,8
+Banana 1kg,Produce,kg,3,1,2026-10-01,3,1,0,7
+Banana 1kg,Produce,kg,3,1,2026-10-02,4,2,0,6
+Banana 1kg,Produce,kg,3,1,2026-10-03,5,3,0,11
+Banana 1kg,Produce,kg,3,1,2026-10-04,6,4,0,11
+Banana 1kg,Produce,kg,3,1,2026-10-05,0,5,0,9
+Banana 1kg,Produce,kg,3,1,2026-10-06,1,6,0,5
+Banana 1kg,Produce,kg,3,1,2026-10-07,2,7,0,6
+Banana 1kg,Produce,kg,3,1,2026-10-08,3,8,0,6
+Banana 1kg,Produce,kg,3,1,2026-10-09,4,9,0,6
+Banana 1kg,Produce,kg,3,1,2026-10-10,5,10,0,5
+Banana 1kg,Produce,kg,3,1,2026-10-11,6,11,0,9
+Banana 1kg,Produce,kg,3,1,2026-10-12,0,12,0,8
+Banana 1kg,Produce,kg,3,1,2026-10-13,1,13,0,7
+Banana 1kg,Produce,kg,3,1,2026-10-14,2,14,0,6
+Banana 1kg,Produce,kg,3,1,2026-10-15,3,15,0,7
+Banana 1kg,Produce,kg,3,1,2026-10-16,4,16,0,8
+Banana 1kg,Produce,kg,3,1,2026-10-17,5,17,0,5
+Banana 1kg,Produce,kg,3,1,2026-10-18,6,18,0,9
+Banana 1kg,Produce,kg,3,1,2026-10-19,0,19,0,8
+Banana 1kg,Produce,kg,3,1,2026-10-20,1,20,1,7
+Banana 1kg,Produce,kg,3,1,2026-10-21,2,21,1,8
+Banana 1kg,Produce,kg,3,1,2026-10-22,3,22,0,8
+Banana 1kg,Produce,kg,3,1,2026-10-23,4,23,0,8
+Banana 1kg,Produce,kg,3,1,2026-10-24,5,24,0,9
+Banana 1kg,Produce,kg,3,1,2026-10-25,6,25,0,10
+Banana 1kg,Produce,kg,3,1,2026-10-26,0,26,0,7
+Banana 1kg,Produce,kg,3,1,2026-10-27,1,27,0,7
+Banana 1kg,Produce,kg,3,1,2026-10-28,2,28,0,8
+Banana 1kg,Produce,kg,3,1,2026-10-29,3,29,0,10
+Banana 1kg,Produce,kg,3,1,2026-10-30,4,30,0,8
+Banana 1kg,Produce,kg,3,1,2026-10-31,5,31,0,9
+Banana 1kg,Produce,kg,3,1,2026-11-01,6,1,0,12
+Banana 1kg,Produce,kg,3,1,2026-11-02,0,2,0,11
+Banana 1kg,Produce,kg,3,1,2026-11-03,1,3,0,8
+Banana 1kg,Produce,kg,3,1,2026-11-04,2,4,0,10
+Banana 1kg,Produce,kg,3,1,2026-11-05,3,5,0,7
+Banana 1kg,Produce,kg,3,1,2026-11-06,4,6,0,7
+Banana 1kg,Produce,kg,3,1,2026-11-07,5,7,0,8
+Banana 1kg,Produce,kg,3,1,2026-11-08,6,8,1,10
+Banana 1kg,Produce,kg,3,1,2026-11-09,0,9,1,8
+Banana 1kg,Produce,kg,3,1,2026-11-10,1,10,0,5
+Banana 1kg,Produce,kg,3,1,2026-11-11,2,11,0,6
+Banana 1kg,Produce,kg,3,1,2026-11-12,3,12,0,7
+Banana 1kg,Produce,kg,3,1,2026-11-13,4,13,0,6
+Banana 1kg,Produce,kg,3,1,2026-11-14,5,14,0,6
+Banana 1kg,Produce,kg,3,1,2026-11-15,6,15,0,11
+Banana 1kg,Produce,kg,3,1,2026-11-16,0,16,0,8
+Banana 1kg,Produce,kg,3,1,2026-11-17,1,17,0,7
+Banana 1kg,Produce,kg,3,1,2026-11-18,2,18,0,6
+Banana 1kg,Produce,kg,3,1,2026-11-19,3,19,0,8
+Banana 1kg,Produce,kg,3,1,2026-11-20,4,20,0,7
+Banana 1kg,Produce,kg,3,1,2026-11-21,5,21,0,10
+Banana 1kg,Produce,kg,3,1,2026-11-22,6,22,0,8
+Banana 1kg,Produce,kg,3,1,2026-11-23,0,23,0,6
+Banana 1kg,Produce,kg,3,1,2026-11-24,1,24,0,7
+Banana 1kg,Produce,kg,3,1,2026-11-25,2,25,0,6
+Banana 1kg,Produce,kg,3,1,2026-11-26,3,26,0,8
+Banana 1kg,Produce,kg,3,1,2026-11-27,4,27,0,9
+Banana 1kg,Produce,kg,3,1,2026-11-28,5,28,0,8
+Banana 1kg,Produce,kg,3,1,2026-11-29,6,29,0,11
+Banana 1kg,Produce,kg,3,1,2026-11-30,0,30,0,8
+Banana 1kg,Produce,kg,3,1,2026-12-01,1,1,0,9
+Banana 1kg,Produce,kg,3,1,2026-12-02,2,2,0,7
+Banana 1kg,Produce,kg,3,1,2026-12-03,3,3,0,8
+Banana 1kg,Produce,kg,3,1,2026-12-04,4,4,0,10
+Banana 1kg,Produce,kg,3,1,2026-12-05,5,5,0,14
+Banana 1kg,Produce,kg,3,1,2026-12-06,6,6,0,12
+Banana 1kg,Produce,kg,3,1,2026-12-07,0,7,0,7
+Banana 1kg,Produce,kg,3,1,2026-12-08,1,8,0,7
+Banana 1kg,Produce,kg,3,1,2026-12-09,2,9,0,8
+Banana 1kg,Produce,kg,3,1,2026-12-10,3,10,0,7
+Banana 1kg,Produce,kg,3,1,2026-12-11,4,11,0,6
+Banana 1kg,Produce,kg,3,1,2026-12-12,5,12,0,8
+Tomato 1kg,Produce,kg,5,1,2026-09-20,6,20,0,8
+Tomato 1kg,Produce,kg,5,1,2026-09-21,0,21,0,5
+Tomato 1kg,Produce,kg,5,1,2026-09-22,1,22,0,4
+Tomato 1kg,Produce,kg,5,1,2026-09-23,2,23,0,4
+Tomato 1kg,Produce,kg,5,1,2026-09-24,3,24,0,6
+Tomato 1kg,Produce,kg,5,1,2026-09-25,4,25,0,5
+Tomato 1kg,Produce,kg,5,1,2026-09-26,5,26,0,8
+Tomato 1kg,Produce,kg,5,1,2026-09-27,6,27,0,9
+Tomato 1kg,Produce,kg,5,1,2026-09-28,0,28,0,8
+Tomato 1kg,Produce,kg,5,1,2026-09-29,1,29,0,6
+Tomato 1kg,Produce,kg,5,1,2026-09-30,2,30,0,7
+Tomato 1kg,Produce,kg,5,1,2026-10-01,3,1,0,6
+Tomato 1kg,Produce,kg,5,1,2026-10-02,4,2,0,7
+Tomato 1kg,Produce,kg,5,1,2026-10-03,5,3,0,7
+Tomato 1kg,Produce,kg,5,1,2026-10-04,6,4,0,11
+Tomato 1kg,Produce,kg,5,1,2026-10-05,0,5,0,7
+Tomato 1kg,Produce,kg,5,1,2026-10-06,1,6,0,5
+Tomato 1kg,Produce,kg,5,1,2026-10-07,2,7,0,5
+Tomato 1kg,Produce,kg,5,1,2026-10-08,3,8,0,6
+Tomato 1kg,Produce,kg,5,1,2026-10-09,4,9,0,7
+Tomato 1kg,Produce,kg,5,1,2026-10-10,5,10,0,5
+Tomato 1kg,Produce,kg,5,1,2026-10-11,6,11,0,7
+Tomato 1kg,Produce,kg,5,1,2026-10-12,0,12,0,6
+Tomato 1kg,Produce,kg,5,1,2026-10-13,1,13,0,8
+Tomato 1kg,Produce,kg,5,1,2026-10-14,2,14,0,6
+Tomato 1kg,Produce,kg,5,1,2026-10-15,3,15,0,6
+Tomato 1kg,Produce,kg,5,1,2026-10-16,4,16,0,7
+Tomato 1kg,Produce,kg,5,1,2026-10-17,5,17,0,9
+Tomato 1kg,Produce,kg,5,1,2026-10-18,6,18,0,8
+Tomato 1kg,Produce,kg,5,1,2026-10-19,0,19,0,6
+Tomato 1kg,Produce,kg,5,1,2026-10-20,1,20,1,7
+Tomato 1kg,Produce,kg,5,1,2026-10-21,2,21,1,6
+Tomato 1kg,Produce,kg,5,1,2026-10-22,3,22,0,6
+Tomato 1kg,Produce,kg,5,1,2026-10-23,4,23,0,6
+Tomato 1kg,Produce,kg,5,1,2026-10-24,5,24,0,9
+Tomato 1kg,Produce,kg,5,1,2026-10-25,6,25,0,10
+Tomato 1kg,Produce,kg,5,1,2026-10-26,0,26,0,8
+Tomato 1kg,Produce,kg,5,1,2026-10-27,1,27,0,7
+Tomato 1kg,Produce,kg,5,1,2026-10-28,2,28,0,4
+Tomato 1kg,Produce,kg,5,1,2026-10-29,3,29,0,7
+Tomato 1kg,Produce,kg,5,1,2026-10-30,4,30,0,7
+Tomato 1kg,Produce,kg,5,1,2026-10-31,5,31,0,8
+Tomato 1kg,Produce,kg,5,1,2026-11-01,6,1,0,11
+Tomato 1kg,Produce,kg,5,1,2026-11-02,0,2,0,7
+Tomato 1kg,Produce,kg,5,1,2026-11-03,1,3,0,5
+Tomato 1kg,Produce,kg,5,1,2026-11-04,2,4,0,7
+Tomato 1kg,Produce,kg,5,1,2026-11-05,3,5,0,6
+Tomato 1kg,Produce,kg,5,1,2026-11-06,4,6,0,6
+Tomato 1kg,Produce,kg,5,1,2026-11-07,5,7,0,6
+Tomato 1kg,Produce,kg,5,1,2026-11-08,6,8,1,7
+Tomato 1kg,Produce,kg,5,1,2026-11-09,0,9,1,4
+Tomato 1kg,Produce,kg,5,1,2026-11-10,1,10,0,7
+Tomato 1kg,Produce,kg,5,1,2026-11-11,2,11,0,6
+Tomato 1kg,Produce,kg,5,1,2026-11-12,3,12,0,7
+Tomato 1kg,Produce,kg,5,1,2026-11-13,4,13,0,8
+Tomato 1kg,Produce,kg,5,1,2026-11-14,5,14,0,7
+Tomato 1kg,Produce,kg,5,1,2026-11-15,6,15,0,6
+Tomato 1kg,Produce,kg,5,1,2026-11-16,0,16,0,5
+Tomato 1kg,Produce,kg,5,1,2026-11-17,1,17,0,4
+Tomato 1kg,Produce,kg,5,1,2026-11-18,2,18,0,5
+Tomato 1kg,Produce,kg,5,1,2026-11-19,3,19,0,6
+Tomato 1kg,Produce,kg,5,1,2026-11-20,4,20,0,4
+Tomato 1kg,Produce,kg,5,1,2026-11-21,5,21,0,7
+Tomato 1kg,Produce,kg,5,1,2026-11-22,6,22,0,6
+Tomato 1kg,Produce,kg,5,1,2026-11-23,0,23,0,6
+Tomato 1kg,Produce,kg,5,1,2026-11-24,1,24,0,5
+Tomato 1kg,Produce,kg,5,1,2026-11-25,2,25,0,5
+Tomato 1kg,Produce,kg,5,1,2026-11-26,3,26,0,6
+Tomato 1kg,Produce,kg,5,1,2026-11-27,4,27,0,6
+Tomato 1kg,Produce,kg,5,1,2026-11-28,5,28,0,7
+Tomato 1kg,Produce,kg,5,1,2026-11-29,6,29,0,6
+Tomato 1kg,Produce,kg,5,1,2026-11-30,0,30,0,7
+Tomato 1kg,Produce,kg,5,1,2026-12-01,1,1,0,9
+Tomato 1kg,Produce,kg,5,1,2026-12-02,2,2,0,9
+Tomato 1kg,Produce,kg,5,1,2026-12-03,3,3,0,8
+Tomato 1kg,Produce,kg,5,1,2026-12-04,4,4,0,8
+Tomato 1kg,Produce,kg,5,1,2026-12-05,5,5,0,8
+Tomato 1kg,Produce,kg,5,1,2026-12-06,6,6,0,10
+Tomato 1kg,Produce,kg,5,1,2026-12-07,0,7,0,6
+Tomato 1kg,Produce,kg,5,1,2026-12-08,1,8,0,5
+Tomato 1kg,Produce,kg,5,1,2026-12-09,2,9,0,5
+Tomato 1kg,Produce,kg,5,1,2026-12-10,3,10,0,6
+Tomato 1kg,Produce,kg,5,1,2026-12-11,4,11,0,6
+Tomato 1kg,Produce,kg,5,1,2026-12-12,5,12,0,7
+Onion 1kg,Produce,kg,14,0,2026-09-20,6,20,0,9
+Onion 1kg,Produce,kg,14,0,2026-09-21,0,21,0,8
+Onion 1kg,Produce,kg,14,0,2026-09-22,1,22,0,10
+Onion 1kg,Produce,kg,14,0,2026-09-23,2,23,0,7
+Onion 1kg,Produce,kg,14,0,2026-09-24,3,24,0,7
+Onion 1kg,Produce,kg,14,0,2026-09-25,4,25,0,9
+Onion 1kg,Produce,kg,14,0,2026-09-26,5,26,0,12
+Onion 1kg,Produce,kg,14,0,2026-09-27,6,27,0,10
+Onion 1kg,Produce,kg,14,0,2026-09-28,0,28,0,9
+Onion 1kg,Produce,kg,14,0,2026-09-29,1,29,0,10
+Onion 1kg,Produce,kg,14,0,2026-09-30,2,30,0,9
+Onion 1kg,Produce,kg,14,0,2026-10-01,3,1,0,10
+Onion 1kg,Produce,kg,14,0,2026-10-02,4,2,0,12
+Onion 1kg,Produce,kg,14,0,2026-10-03,5,3,0,10
+Onion 1kg,Produce,kg,14,0,2026-10-04,6,4,0,13
+Onion 1kg,Produce,kg,14,0,2026-10-05,0,5,0,9
+Onion 1kg,Produce,kg,14,0,2026-10-06,1,6,0,9
+Onion 1kg,Produce,kg,14,0,2026-10-07,2,7,0,5
+Onion 1kg,Produce,kg,14,0,2026-10-08,3,8,0,7
+Onion 1kg,Produce,kg,14,0,2026-10-09,4,9,0,7
+Onion 1kg,Produce,kg,14,0,2026-10-10,5,10,0,10
+Onion 1kg,Produce,kg,14,0,2026-10-11,6,11,0,11
+Onion 1kg,Produce,kg,14,0,2026-10-12,0,12,0,10
+Onion 1kg,Produce,kg,14,0,2026-10-13,1,13,0,5
+Onion 1kg,Produce,kg,14,0,2026-10-14,2,14,0,8
+Onion 1kg,Produce,kg,14,0,2026-10-15,3,15,0,7
+Onion 1kg,Produce,kg,14,0,2026-10-16,4,16,0,7
+Onion 1kg,Produce,kg,14,0,2026-10-17,5,17,0,10
+Onion 1kg,Produce,kg,14,0,2026-10-18,6,18,0,9
+Onion 1kg,Produce,kg,14,0,2026-10-19,0,19,0,5
+Onion 1kg,Produce,kg,14,0,2026-10-20,1,20,1,7
+Onion 1kg,Produce,kg,14,0,2026-10-21,2,21,1,6
+Onion 1kg,Produce,kg,14,0,2026-10-22,3,22,0,7
+Onion 1kg,Produce,kg,14,0,2026-10-23,4,23,0,9
+Onion 1kg,Produce,kg,14,0,2026-10-24,5,24,0,10
+Onion 1kg,Produce,kg,14,0,2026-10-25,6,25,0,13
+Onion 1kg,Produce,kg,14,0,2026-10-26,0,26,0,9
+Onion 1kg,Produce,kg,14,0,2026-10-27,1,27,0,6
+Onion 1kg,Produce,kg,14,0,2026-10-28,2,28,0,7
+Onion 1kg,Produce,kg,14,0,2026-10-29,3,29,0,7
+Onion 1kg,Produce,kg,14,0,2026-10-30,4,30,0,8
+Onion 1kg,Produce,kg,14,0,2026-10-31,5,31,0,11
+Onion 1kg,Produce,kg,14,0,2026-11-01,6,1,0,11
+Onion 1kg,Produce,kg,14,0,2026-11-02,0,2,0,7
+Onion 1kg,Produce,kg,14,0,2026-11-03,1,3,0,10
+Onion 1kg,Produce,kg,14,0,2026-11-04,2,4,0,9
+Onion 1kg,Produce,kg,14,0,2026-11-05,3,5,0,10
+Onion 1kg,Produce,kg,14,0,2026-11-06,4,6,0,8
+Onion 1kg,Produce,kg,14,0,2026-11-07,5,7,0,10
+Onion 1kg,Produce,kg,14,0,2026-11-08,6,8,1,10
+Onion 1kg,Produce,kg,14,0,2026-11-09,0,9,1,10
+Onion 1kg,Produce,kg,14,0,2026-11-10,1,10,0,8
+Onion 1kg,Produce,kg,14,0,2026-11-11,2,11,0,8
+Onion 1kg,Produce,kg,14,0,2026-11-12,3,12,0,8
+Onion 1kg,Produce,kg,14,0,2026-11-13,4,13,0,6
+Onion 1kg,Produce,kg,14,0,2026-11-14,5,14,0,9
+Onion 1kg,Produce,kg,14,0,2026-11-15,6,15,0,10
+Onion 1kg,Produce,kg,14,0,2026-11-16,0,16,0,8
+Onion 1kg,Produce,kg,14,0,2026-11-17,1,17,0,6
+Onion 1kg,Produce,kg,14,0,2026-11-18,2,18,0,9
+Onion 1kg,Produce,kg,14,0,2026-11-19,3,19,0,8
+Onion 1kg,Produce,kg,14,0,2026-11-20,4,20,0,7
+Onion 1kg,Produce,kg,14,0,2026-11-21,5,21,0,7
+Onion 1kg,Produce,kg,14,0,2026-11-22,6,22,0,10
+Onion 1kg,Produce,kg,14,0,2026-11-23,0,23,0,8
+Onion 1kg,Produce,kg,14,0,2026-11-24,1,24,0,6
+Onion 1kg,Produce,kg,14,0,2026-11-25,2,25,0,8
+Onion 1kg,Produce,kg,14,0,2026-11-26,3,26,0,8
+Onion 1kg,Produce,kg,14,0,2026-11-27,4,27,0,10
+Onion 1kg,Produce,kg,14,0,2026-11-28,5,28,0,9
+Onion 1kg,Produce,kg,14,0,2026-11-29,6,29,0,12
+Onion 1kg,Produce,kg,14,0,2026-11-30,0,30,0,11
+Onion 1kg,Produce,kg,14,0,2026-12-01,1,1,0,13
+Onion 1kg,Produce,kg,14,0,2026-12-02,2,2,0,8
+Onion 1kg,Produce,kg,14,0,2026-12-03,3,3,0,9
+Onion 1kg,Produce,kg,14,0,2026-12-04,4,4,0,9
+Onion 1kg,Produce,kg,14,0,2026-12-05,5,5,0,13
+Onion 1kg,Produce,kg,14,0,2026-12-06,6,6,0,8
+Onion 1kg,Produce,kg,14,0,2026-12-07,0,7,0,8
+Onion 1kg,Produce,kg,14,0,2026-12-08,1,8,0,7
+Onion 1kg,Produce,kg,14,0,2026-12-09,2,9,0,6
+Onion 1kg,Produce,kg,14,0,2026-12-10,3,10,0,6
+Onion 1kg,Produce,kg,14,0,2026-12-11,4,11,0,8
+Onion 1kg,Produce,kg,14,0,2026-12-12,5,12,0,6
+Atta 5kg,Staples,bag,180,0,2026-09-20,6,20,0,3
+Atta 5kg,Staples,bag,180,0,2026-09-21,0,21,0,3
+Atta 5kg,Staples,bag,180,0,2026-09-22,1,22,0,3
+Atta 5kg,Staples,bag,180,0,2026-09-23,2,23,0,3
+Atta 5kg,Staples,bag,180,0,2026-09-24,3,24,0,2
+Atta 5kg,Staples,bag,180,0,2026-09-25,4,25,0,3
+Atta 5kg,Staples,bag,180,0,2026-09-26,5,26,0,5
+Atta 5kg,Staples,bag,180,0,2026-09-27,6,27,0,5
+Atta 5kg,Staples,bag,180,0,2026-09-28,0,28,0,4
+Atta 5kg,Staples,bag,180,0,2026-09-29,1,29,0,3
+Atta 5kg,Staples,bag,180,0,2026-09-30,2,30,0,4
+Atta 5kg,Staples,bag,180,0,2026-10-01,3,1,0,3
+Atta 5kg,Staples,bag,180,0,2026-10-02,4,2,0,3
+Atta 5kg,Staples,bag,180,0,2026-10-03,5,3,0,4
+Atta 5kg,Staples,bag,180,0,2026-10-04,6,4,0,6
+Atta 5kg,Staples,bag,180,0,2026-10-05,0,5,0,4
+Atta 5kg,Staples,bag,180,0,2026-10-06,1,6,0,3
+Atta 5kg,Staples,bag,180,0,2026-10-07,2,7,0,3
+Atta 5kg,Staples,bag,180,0,2026-10-08,3,8,0,3
+Atta 5kg,Staples,bag,180,0,2026-10-09,4,9,0,3
+Atta 5kg,Staples,bag,180,0,2026-10-10,5,10,0,3
+Atta 5kg,Staples,bag,180,0,2026-10-11,6,11,0,6
+Atta 5kg,Staples,bag,180,0,2026-10-12,0,12,0,4
+Atta 5kg,Staples,bag,180,0,2026-10-13,1,13,0,3
+Atta 5kg,Staples,bag,180,0,2026-10-14,2,14,0,3
+Atta 5kg,Staples,bag,180,0,2026-10-15,3,15,0,3
+Atta 5kg,Staples,bag,180,0,2026-10-16,4,16,0,4
+Atta 5kg,Staples,bag,180,0,2026-10-17,5,17,0,3
+Atta 5kg,Staples,bag,180,0,2026-10-18,6,18,0,3
+Atta 5kg,Staples,bag,180,0,2026-10-19,0,19,0,3
+Atta 5kg,Staples,bag,180,0,2026-10-20,1,20,1,4
+Atta 5kg,Staples,bag,180,0,2026-10-21,2,21,1,4
+Atta 5kg,Staples,bag,180,0,2026-10-22,3,22,0,4
+Atta 5kg,Staples,bag,180,0,2026-10-23,4,23,0,3
+Atta 5kg,Staples,bag,180,0,2026-10-24,5,24,0,4
+Atta 5kg,Staples,bag,180,0,2026-10-25,6,25,0,3
+Atta 5kg,Staples,bag,180,0,2026-10-26,0,26,0,4
+Atta 5kg,Staples,bag,180,0,2026-10-27,1,27,0,4
+Atta 5kg,Staples,bag,180,0,2026-10-28,2,28,0,4
+Atta 5kg,Staples,bag,180,0,2026-10-29,3,29,0,4
+Atta 5kg,Staples,bag,180,0,2026-10-30,4,30,0,4
+Atta 5kg,Staples,bag,180,0,2026-10-31,5,31,0,5
+Atta 5kg,Staples,bag,180,0,2026-11-01,6,1,0,4
+Atta 5kg,Staples,bag,180,0,2026-11-02,0,2,0,4
+Atta 5kg,Staples,bag,180,0,2026-11-03,1,3,0,4
+Atta 5kg,Staples,bag,180,0,2026-11-04,2,4,0,4
+Atta 5kg,Staples,bag,180,0,2026-11-05,3,5,0,3
+Atta 5kg,Staples,bag,180,0,2026-11-06,4,6,0,3
+Atta 5kg,Staples,bag,180,0,2026-11-07,5,7,0,3
+Atta 5kg,Staples,bag,180,0,2026-11-08,6,8,1,5
+Atta 5kg,Staples,bag,180,0,2026-11-09,0,9,1,4
+Atta 5kg,Staples,bag,180,0,2026-11-10,1,10,0,2
+Atta 5kg,Staples,bag,180,0,2026-11-11,2,11,0,3
+Atta 5kg,Staples,bag,180,0,2026-11-12,3,12,0,3
+Atta 5kg,Staples,bag,180,0,2026-11-13,4,13,0,3
+Atta 5kg,Staples,bag,180,0,2026-11-14,5,14,0,3
+Atta 5kg,Staples,bag,180,0,2026-11-15,6,15,0,4
+Atta 5kg,Staples,bag,180,0,2026-11-16,0,16,0,3
+Atta 5kg,Staples,bag,180,0,2026-11-17,1,17,0,3
+Atta 5kg,Staples,bag,180,0,2026-11-18,2,18,0,2
+Atta 5kg,Staples,bag,180,0,2026-11-19,3,19,0,4
+Atta 5kg,Staples,bag,180,0,2026-11-20,4,20,0,4
+Atta 5kg,Staples,bag,180,0,2026-11-21,5,21,0,5
+Atta 5kg,Staples,bag,180,0,2026-11-22,6,22,0,4
+Atta 5kg,Staples,bag,180,0,2026-11-23,0,23,0,4
+Atta 5kg,Staples,bag,180,0,2026-11-24,1,24,0,3
+Atta 5kg,Staples,bag,180,0,2026-11-25,2,25,0,3
+Atta 5kg,Staples,bag,180,0,2026-11-26,3,26,0,4
+Atta 5kg,Staples,bag,180,0,2026-11-27,4,27,0,3
+Atta 5kg,Staples,bag,180,0,2026-11-28,5,28,0,5
+Atta 5kg,Staples,bag,180,0,2026-11-29,6,29,0,4
+Atta 5kg,Staples,bag,180,0,2026-11-30,0,30,0,4
+Atta 5kg,Staples,bag,180,0,2026-12-01,1,1,0,4
+Atta 5kg,Staples,bag,180,0,2026-12-02,2,2,0,3
+Atta 5kg,Staples,bag,180,0,2026-12-03,3,3,0,4
+Atta 5kg,Staples,bag,180,0,2026-12-04,4,4,0,4
+Atta 5kg,Staples,bag,180,0,2026-12-05,5,5,0,4
+Atta 5kg,Staples,bag,180,0,2026-12-06,6,6,0,4
+Atta 5kg,Staples,bag,180,0,2026-12-07,0,7,0,3
+Atta 5kg,Staples,bag,180,0,2026-12-08,1,8,0,2
+Atta 5kg,Staples,bag,180,0,2026-12-09,2,9,0,3
+Atta 5kg,Staples,bag,180,0,2026-12-10,3,10,0,3
+Atta 5kg,Staples,bag,180,0,2026-12-11,4,11,0,3
+Atta 5kg,Staples,bag,180,0,2026-12-12,5,12,0,4
+Rice 5kg,Staples,bag,180,0,2026-09-20,6,20,0,4
+Rice 5kg,Staples,bag,180,0,2026-09-21,0,21,0,2
+Rice 5kg,Staples,bag,180,0,2026-09-22,1,22,0,2
+Rice 5kg,Staples,bag,180,0,2026-09-23,2,23,0,2
+Rice 5kg,Staples,bag,180,0,2026-09-24,3,24,0,3
+Rice 5kg,Staples,bag,180,0,2026-09-25,4,25,0,2
+Rice 5kg,Staples,bag,180,0,2026-09-26,5,26,0,4
+Rice 5kg,Staples,bag,180,0,2026-09-27,6,27,0,3
+Rice 5kg,Staples,bag,180,0,2026-09-28,0,28,0,2
+Rice 5kg,Staples,bag,180,0,2026-09-29,1,29,0,3
+Rice 5kg,Staples,bag,180,0,2026-09-30,2,30,0,3
+Rice 5kg,Staples,bag,180,0,2026-10-01,3,1,0,2
+Rice 5kg,Staples,bag,180,0,2026-10-02,4,2,0,3
+Rice 5kg,Staples,bag,180,0,2026-10-03,5,3,0,4
+Rice 5kg,Staples,bag,180,0,2026-10-04,6,4,0,5
+Rice 5kg,Staples,bag,180,0,2026-10-05,0,5,0,3
+Rice 5kg,Staples,bag,180,0,2026-10-06,1,6,0,3
+Rice 5kg,Staples,bag,180,0,2026-10-07,2,7,0,3
+Rice 5kg,Staples,bag,180,0,2026-10-08,3,8,0,2
+Rice 5kg,Staples,bag,180,0,2026-10-09,4,9,0,3
+Rice 5kg,Staples,bag,180,0,2026-10-10,5,10,0,3
+Rice 5kg,Staples,bag,180,0,2026-10-11,6,11,0,3
+Rice 5kg,Staples,bag,180,0,2026-10-12,0,12,0,2
+Rice 5kg,Staples,bag,180,0,2026-10-13,1,13,0,2
+Rice 5kg,Staples,bag,180,0,2026-10-14,2,14,0,2
+Rice 5kg,Staples,bag,180,0,2026-10-15,3,15,0,2
+Rice 5kg,Staples,bag,180,0,2026-10-16,4,16,0,2
+Rice 5kg,Staples,bag,180,0,2026-10-17,5,17,0,4
+Rice 5kg,Staples,bag,180,0,2026-10-18,6,18,0,3
+Rice 5kg,Staples,bag,180,0,2026-10-19,0,19,0,3
+Rice 5kg,Staples,bag,180,0,2026-10-20,1,20,1,4
+Rice 5kg,Staples,bag,180,0,2026-10-21,2,21,1,3
+Rice 5kg,Staples,bag,180,0,2026-10-22,3,22,0,3
+Rice 5kg,Staples,bag,180,0,2026-10-23,4,23,0,2
+Rice 5kg,Staples,bag,180,0,2026-10-24,5,24,0,3
+Rice 5kg,Staples,bag,180,0,2026-10-25,6,25,0,3
+Rice 5kg,Staples,bag,180,0,2026-10-26,0,26,0,4
+Rice 5kg,Staples,bag,180,0,2026-10-27,1,27,0,3
+Rice 5kg,Staples,bag,180,0,2026-10-28,2,28,0,2
+Rice 5kg,Staples,bag,180,0,2026-10-29,3,29,0,2
+Rice 5kg,Staples,bag,180,0,2026-10-30,4,30,0,3
+Rice 5kg,Staples,bag,180,0,2026-10-31,5,31,0,4
+Rice 5kg,Staples,bag,180,0,2026-11-01,6,1,0,5
+Rice 5kg,Staples,bag,180,0,2026-11-02,0,2,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-03,1,3,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-04,2,4,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-05,3,5,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-06,4,6,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-07,5,7,0,2
+Rice 5kg,Staples,bag,180,0,2026-11-08,6,8,1,5
+Rice 5kg,Staples,bag,180,0,2026-11-09,0,9,1,3
+Rice 5kg,Staples,bag,180,0,2026-11-10,1,10,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-11,2,11,0,2
+Rice 5kg,Staples,bag,180,0,2026-11-12,3,12,0,2
+Rice 5kg,Staples,bag,180,0,2026-11-13,4,13,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-14,5,14,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-15,6,15,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-16,0,16,0,2
+Rice 5kg,Staples,bag,180,0,2026-11-17,1,17,0,2
+Rice 5kg,Staples,bag,180,0,2026-11-18,2,18,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-19,3,19,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-20,4,20,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-21,5,21,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-22,6,22,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-23,0,23,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-24,1,24,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-25,2,25,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-26,3,26,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-27,4,27,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-28,5,28,0,3
+Rice 5kg,Staples,bag,180,0,2026-11-29,6,29,0,4
+Rice 5kg,Staples,bag,180,0,2026-11-30,0,30,0,3
+Rice 5kg,Staples,bag,180,0,2026-12-01,1,1,0,3
+Rice 5kg,Staples,bag,180,0,2026-12-02,2,2,0,3
+Rice 5kg,Staples,bag,180,0,2026-12-03,3,3,0,3
+Rice 5kg,Staples,bag,180,0,2026-12-04,4,4,0,3
+Rice 5kg,Staples,bag,180,0,2026-12-05,5,5,0,4
+Rice 5kg,Staples,bag,180,0,2026-12-06,6,6,0,4
+Rice 5kg,Staples,bag,180,0,2026-12-07,0,7,0,2
+Rice 5kg,Staples,bag,180,0,2026-12-08,1,8,0,3
+Rice 5kg,Staples,bag,180,0,2026-12-09,2,9,0,3
+Rice 5kg,Staples,bag,180,0,2026-12-10,3,10,0,3
+Rice 5kg,Staples,bag,180,0,2026-12-11,4,11,0,3
+Rice 5kg,Staples,bag,180,0,2026-12-12,5,12,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-09-20,6,20,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-09-21,0,21,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-09-22,1,22,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-09-23,2,23,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-09-24,3,24,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-09-25,4,25,0,2
+Toor dal 1kg,Staples,pkt,180,0,2026-09-26,5,26,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-09-27,6,27,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-09-28,0,28,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-09-29,1,29,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-09-30,2,30,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-10-01,3,1,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-10-02,4,2,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-10-03,5,3,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-10-04,6,4,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-10-05,0,5,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-10-06,1,6,0,2
+Toor dal 1kg,Staples,pkt,180,0,2026-10-07,2,7,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-10-08,3,8,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-10-09,4,9,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-10-10,5,10,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-10-11,6,11,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-10-12,0,12,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-10-13,1,13,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-10-14,2,14,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-10-15,3,15,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-10-16,4,16,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-10-17,5,17,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-10-18,6,18,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-10-19,0,19,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-10-20,1,20,1,4
+Toor dal 1kg,Staples,pkt,180,0,2026-10-21,2,21,1,4
+Toor dal 1kg,Staples,pkt,180,0,2026-10-22,3,22,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-10-23,4,23,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-10-24,5,24,0,5
+Toor dal 1kg,Staples,pkt,180,0,2026-10-25,6,25,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-10-26,0,26,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-10-27,1,27,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-10-28,2,28,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-10-29,3,29,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-10-30,4,30,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-10-31,5,31,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-11-01,6,1,0,5
+Toor dal 1kg,Staples,pkt,180,0,2026-11-02,0,2,0,6
+Toor dal 1kg,Staples,pkt,180,0,2026-11-03,1,3,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-11-04,2,4,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-11-05,3,5,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-11-06,4,6,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-11-07,5,7,0,5
+Toor dal 1kg,Staples,pkt,180,0,2026-11-08,6,8,1,5
+Toor dal 1kg,Staples,pkt,180,0,2026-11-09,0,9,1,4
+Toor dal 1kg,Staples,pkt,180,0,2026-11-10,1,10,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-11-11,2,11,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-11-12,3,12,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-11-13,4,13,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-11-14,5,14,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-11-15,6,15,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-11-16,0,16,0,2
+Toor dal 1kg,Staples,pkt,180,0,2026-11-17,1,17,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-11-18,2,18,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-11-19,3,19,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-11-20,4,20,0,5
+Toor dal 1kg,Staples,pkt,180,0,2026-11-21,5,21,0,5
+Toor dal 1kg,Staples,pkt,180,0,2026-11-22,6,22,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-11-23,0,23,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-11-24,1,24,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-11-25,2,25,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-11-26,3,26,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-11-27,4,27,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-11-28,5,28,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-11-29,6,29,0,6
+Toor dal 1kg,Staples,pkt,180,0,2026-11-30,0,30,0,2
+Toor dal 1kg,Staples,pkt,180,0,2026-12-01,1,1,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-12-02,2,2,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-12-03,3,3,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-12-04,4,4,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-12-05,5,5,0,5
+Toor dal 1kg,Staples,pkt,180,0,2026-12-06,6,6,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-12-07,0,7,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-12-08,1,8,0,2
+Toor dal 1kg,Staples,pkt,180,0,2026-12-09,2,9,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-12-10,3,10,0,3
+Toor dal 1kg,Staples,pkt,180,0,2026-12-11,4,11,0,4
+Toor dal 1kg,Staples,pkt,180,0,2026-12-12,5,12,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-09-20,6,20,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-09-21,0,21,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-09-22,1,22,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-09-23,2,23,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-09-24,3,24,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-09-25,4,25,0,6
+Sugar 1kg,Staples,pkt,365,0,2026-09-26,5,26,0,8
+Sugar 1kg,Staples,pkt,365,0,2026-09-27,6,27,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-09-28,0,28,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-09-29,1,29,0,6
+Sugar 1kg,Staples,pkt,365,0,2026-09-30,2,30,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-10-01,3,1,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-10-02,4,2,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-10-03,5,3,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-10-04,6,4,0,6
+Sugar 1kg,Staples,pkt,365,0,2026-10-05,0,5,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-10-06,1,6,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-10-07,2,7,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-10-08,3,8,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-10-09,4,9,0,3
+Sugar 1kg,Staples,pkt,365,0,2026-10-10,5,10,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-10-11,6,11,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-10-12,0,12,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-10-13,1,13,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-10-14,2,14,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-10-15,3,15,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-10-16,4,16,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-10-17,5,17,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-10-18,6,18,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-10-19,0,19,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-10-20,1,20,1,5
+Sugar 1kg,Staples,pkt,365,0,2026-10-21,2,21,1,4
+Sugar 1kg,Staples,pkt,365,0,2026-10-22,3,22,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-10-23,4,23,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-10-24,5,24,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-10-25,6,25,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-10-26,0,26,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-10-27,1,27,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-10-28,2,28,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-10-29,3,29,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-10-30,4,30,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-10-31,5,31,0,3
+Sugar 1kg,Staples,pkt,365,0,2026-11-01,6,1,0,6
+Sugar 1kg,Staples,pkt,365,0,2026-11-02,0,2,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-11-03,1,3,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-11-04,2,4,0,6
+Sugar 1kg,Staples,pkt,365,0,2026-11-05,3,5,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-11-06,4,6,0,3
+Sugar 1kg,Staples,pkt,365,0,2026-11-07,5,7,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-11-08,6,8,1,8
+Sugar 1kg,Staples,pkt,365,0,2026-11-09,0,9,1,5
+Sugar 1kg,Staples,pkt,365,0,2026-11-10,1,10,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-11-11,2,11,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-11-12,3,12,0,6
+Sugar 1kg,Staples,pkt,365,0,2026-11-13,4,13,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-11-14,5,14,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-11-15,6,15,0,6
+Sugar 1kg,Staples,pkt,365,0,2026-11-16,0,16,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-11-17,1,17,0,3
+Sugar 1kg,Staples,pkt,365,0,2026-11-18,2,18,0,3
+Sugar 1kg,Staples,pkt,365,0,2026-11-19,3,19,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-11-20,4,20,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-11-21,5,21,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-11-22,6,22,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-11-23,0,23,0,6
+Sugar 1kg,Staples,pkt,365,0,2026-11-24,1,24,0,3
+Sugar 1kg,Staples,pkt,365,0,2026-11-25,2,25,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-11-26,3,26,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-11-27,4,27,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-11-28,5,28,0,6
+Sugar 1kg,Staples,pkt,365,0,2026-11-29,6,29,0,6
+Sugar 1kg,Staples,pkt,365,0,2026-11-30,0,30,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-12-01,1,1,0,3
+Sugar 1kg,Staples,pkt,365,0,2026-12-02,2,2,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-12-03,3,3,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-12-04,4,4,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-12-05,5,5,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-12-06,6,6,0,5
+Sugar 1kg,Staples,pkt,365,0,2026-12-07,0,7,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-12-08,1,8,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-12-09,2,9,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-12-10,3,10,0,4
+Sugar 1kg,Staples,pkt,365,0,2026-12-11,4,11,0,3
+Sugar 1kg,Staples,pkt,365,0,2026-12-12,5,12,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-09-20,6,20,0,5
+Sunflower oil 1L,Staples,btl,365,0,2026-09-21,0,21,0,2
+Sunflower oil 1L,Staples,btl,365,0,2026-09-22,1,22,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-09-23,2,23,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-09-24,3,24,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-09-25,4,25,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-09-26,5,26,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-09-27,6,27,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-09-28,0,28,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-09-29,1,29,0,2
+Sunflower oil 1L,Staples,btl,365,0,2026-09-30,2,30,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-01,3,1,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-02,4,2,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-03,5,3,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-10-04,6,4,0,5
+Sunflower oil 1L,Staples,btl,365,0,2026-10-05,0,5,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-10-06,1,6,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-07,2,7,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-08,3,8,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-09,4,9,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-10-10,5,10,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-10-11,6,11,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-10-12,0,12,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-13,1,13,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-14,2,14,0,2
+Sunflower oil 1L,Staples,btl,365,0,2026-10-15,3,15,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-16,4,16,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-17,5,17,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-18,6,18,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-19,0,19,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-20,1,20,1,4
+Sunflower oil 1L,Staples,btl,365,0,2026-10-21,2,21,1,4
+Sunflower oil 1L,Staples,btl,365,0,2026-10-22,3,22,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-23,4,23,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-24,5,24,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-25,6,25,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-26,0,26,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-10-27,1,27,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-28,2,28,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-10-29,3,29,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-10-30,4,30,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-10-31,5,31,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-11-01,6,1,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-11-02,0,2,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-11-03,1,3,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-11-04,2,4,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-11-05,3,5,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-11-06,4,6,0,2
+Sunflower oil 1L,Staples,btl,365,0,2026-11-07,5,7,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-11-08,6,8,1,6
+Sunflower oil 1L,Staples,btl,365,0,2026-11-09,0,9,1,4
+Sunflower oil 1L,Staples,btl,365,0,2026-11-10,1,10,0,2
+Sunflower oil 1L,Staples,btl,365,0,2026-11-11,2,11,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-11-12,3,12,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-11-13,4,13,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-11-14,5,14,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-11-15,6,15,0,5
+Sunflower oil 1L,Staples,btl,365,0,2026-11-16,0,16,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-11-17,1,17,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-11-18,2,18,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-11-19,3,19,0,2
+Sunflower oil 1L,Staples,btl,365,0,2026-11-20,4,20,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-11-21,5,21,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-11-22,6,22,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-11-23,0,23,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-11-24,1,24,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-11-25,2,25,0,2
+Sunflower oil 1L,Staples,btl,365,0,2026-11-26,3,26,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-11-27,4,27,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-11-28,5,28,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-11-29,6,29,0,5
+Sunflower oil 1L,Staples,btl,365,0,2026-11-30,0,30,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-12-01,1,1,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-12-02,2,2,0,2
+Sunflower oil 1L,Staples,btl,365,0,2026-12-03,3,3,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-12-04,4,4,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-12-05,5,5,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-12-06,6,6,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-12-07,0,7,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-12-08,1,8,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-12-09,2,9,0,2
+Sunflower oil 1L,Staples,btl,365,0,2026-12-10,3,10,0,4
+Sunflower oil 1L,Staples,btl,365,0,2026-12-11,4,11,0,3
+Sunflower oil 1L,Staples,btl,365,0,2026-12-12,5,12,0,3
+Tea powder 250g,Beverages,pkt,365,0,2026-09-20,6,20,0,5
+Tea powder 250g,Beverages,pkt,365,0,2026-09-21,0,21,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-09-22,1,22,0,3
+Tea powder 250g,Beverages,pkt,365,0,2026-09-23,2,23,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-09-24,3,24,0,3
+Tea powder 250g,Beverages,pkt,365,0,2026-09-25,4,25,0,3
+Tea powder 250g,Beverages,pkt,365,0,2026-09-26,5,26,0,5
+Tea powder 250g,Beverages,pkt,365,0,2026-09-27,6,27,0,6
+Tea powder 250g,Beverages,pkt,365,0,2026-09-28,0,28,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-09-29,1,29,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-09-30,2,30,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-01,3,1,0,6
+Tea powder 250g,Beverages,pkt,365,0,2026-10-02,4,2,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-03,5,3,0,6
+Tea powder 250g,Beverages,pkt,365,0,2026-10-04,6,4,0,6
+Tea powder 250g,Beverages,pkt,365,0,2026-10-05,0,5,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-06,1,6,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-07,2,7,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-08,3,8,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-09,4,9,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-10,5,10,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-11,6,11,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-12,0,12,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-13,1,13,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-14,2,14,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-15,3,15,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-16,4,16,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-17,5,17,0,5
+Tea powder 250g,Beverages,pkt,365,0,2026-10-18,6,18,0,5
+Tea powder 250g,Beverages,pkt,365,0,2026-10-19,0,19,0,3
+Tea powder 250g,Beverages,pkt,365,0,2026-10-20,1,20,1,3
+Tea powder 250g,Beverages,pkt,365,0,2026-10-21,2,21,1,3
+Tea powder 250g,Beverages,pkt,365,0,2026-10-22,3,22,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-23,4,23,0,3
+Tea powder 250g,Beverages,pkt,365,0,2026-10-24,5,24,0,5
+Tea powder 250g,Beverages,pkt,365,0,2026-10-25,6,25,0,5
+Tea powder 250g,Beverages,pkt,365,0,2026-10-26,0,26,0,5
+Tea powder 250g,Beverages,pkt,365,0,2026-10-27,1,27,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-28,2,28,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-29,3,29,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-30,4,30,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-10-31,5,31,0,5
+Tea powder 250g,Beverages,pkt,365,0,2026-11-01,6,1,0,5
+Tea powder 250g,Beverages,pkt,365,0,2026-11-02,0,2,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-11-03,1,3,0,5
+Tea powder 250g,Beverages,pkt,365,0,2026-11-04,2,4,0,3
+Tea powder 250g,Beverages,pkt,365,0,2026-11-05,3,5,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-11-06,4,6,0,3
+Tea powder 250g,Beverages,pkt,365,0,2026-11-07,5,7,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-11-08,6,8,1,6
+Tea powder 250g,Beverages,pkt,365,0,2026-11-09,0,9,1,4
+Tea powder 250g,Beverages,pkt,365,0,2026-11-10,1,10,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-11-11,2,11,0,3
+Tea powder 250g,Beverages,pkt,365,0,2026-11-12,3,12,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-11-13,4,13,0,3
+Tea powder 250g,Beverages,pkt,365,0,2026-11-14,5,14,0,5
+Tea powder 250g,Beverages,pkt,365,0,2026-11-15,6,15,0,5
+Tea powder 250g,Beverages,pkt,365,0,2026-11-16,0,16,0,2
+Tea powder 250g,Beverages,pkt,365,0,2026-11-17,1,17,0,3
+Tea powder 250g,Beverages,pkt,365,0,2026-11-18,2,18,0,3
+Tea powder 250g,Beverages,pkt,365,0,2026-11-19,3,19,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-11-20,4,20,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-11-21,5,21,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-11-22,6,22,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-11-23,0,23,0,5
+Tea powder 250g,Beverages,pkt,365,0,2026-11-24,1,24,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-11-25,2,25,0,3
+Tea powder 250g,Beverages,pkt,365,0,2026-11-26,3,26,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-11-27,4,27,0,3
+Tea powder 250g,Beverages,pkt,365,0,2026-11-28,5,28,0,5
+Tea powder 250g,Beverages,pkt,365,0,2026-11-29,6,29,0,8
+Tea powder 250g,Beverages,pkt,365,0,2026-11-30,0,30,0,5
+Tea powder 250g,Beverages,pkt,365,0,2026-12-01,1,1,0,5
+Tea powder 250g,Beverages,pkt,365,0,2026-12-02,2,2,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-12-03,3,3,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-12-04,4,4,0,5
+Tea powder 250g,Beverages,pkt,365,0,2026-12-05,5,5,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-12-06,6,6,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-12-07,0,7,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-12-08,1,8,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-12-09,2,9,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-12-10,3,10,0,4
+Tea powder 250g,Beverages,pkt,365,0,2026-12-11,4,11,0,3
+Tea powder 250g,Beverages,pkt,365,0,2026-12-12,5,12,0,3
+Coffee 50g,Beverages,pkt,365,0,2026-09-20,6,20,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-09-21,0,21,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-09-22,1,22,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-09-23,2,23,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-09-24,3,24,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-09-25,4,25,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-09-26,5,26,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-09-27,6,27,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-09-28,0,28,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-09-29,1,29,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-09-30,2,30,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-10-01,3,1,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-10-02,4,2,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-10-03,5,3,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-10-04,6,4,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-10-05,0,5,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-10-06,1,6,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-10-07,2,7,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-10-08,3,8,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-10-09,4,9,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-10-10,5,10,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-10-11,6,11,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-10-12,0,12,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-10-13,1,13,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-10-14,2,14,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-10-15,3,15,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-10-16,4,16,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-10-17,5,17,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-10-18,6,18,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-10-19,0,19,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-10-20,1,20,1,1
+Coffee 50g,Beverages,pkt,365,0,2026-10-21,2,21,1,2
+Coffee 50g,Beverages,pkt,365,0,2026-10-22,3,22,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-10-23,4,23,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-10-24,5,24,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-10-25,6,25,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-10-26,0,26,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-10-27,1,27,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-10-28,2,28,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-10-29,3,29,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-10-30,4,30,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-10-31,5,31,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-11-01,6,1,0,3
+Coffee 50g,Beverages,pkt,365,0,2026-11-02,0,2,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-11-03,1,3,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-11-04,2,4,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-11-05,3,5,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-11-06,4,6,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-11-07,5,7,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-11-08,6,8,1,2
+Coffee 50g,Beverages,pkt,365,0,2026-11-09,0,9,1,2
+Coffee 50g,Beverages,pkt,365,0,2026-11-10,1,10,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-11-11,2,11,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-11-12,3,12,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-11-13,4,13,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-11-14,5,14,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-11-15,6,15,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-11-16,0,16,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-11-17,1,17,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-11-18,2,18,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-11-19,3,19,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-11-20,4,20,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-11-21,5,21,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-11-22,6,22,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-11-23,0,23,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-11-24,1,24,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-11-25,2,25,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-11-26,3,26,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-11-27,4,27,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-11-28,5,28,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-11-29,6,29,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-11-30,0,30,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-12-01,1,1,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-12-02,2,2,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-12-03,3,3,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-12-04,4,4,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-12-05,5,5,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-12-06,6,6,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-12-07,0,7,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-12-08,1,8,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-12-09,2,9,0,1
+Coffee 50g,Beverages,pkt,365,0,2026-12-10,3,10,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-12-11,4,11,0,2
+Coffee 50g,Beverages,pkt,365,0,2026-12-12,5,12,0,2
+Cold drink 750ml,Beverages,btl,120,0,2026-09-20,6,20,0,10
+Cold drink 750ml,Beverages,btl,120,0,2026-09-21,0,21,0,9
+Cold drink 750ml,Beverages,btl,120,0,2026-09-22,1,22,0,7
+Cold drink 750ml,Beverages,btl,120,0,2026-09-23,2,23,0,8
+Cold drink 750ml,Beverages,btl,120,0,2026-09-24,3,24,0,8
+Cold drink 750ml,Beverages,btl,120,0,2026-09-25,4,25,0,9
+Cold drink 750ml,Beverages,btl,120,0,2026-09-26,5,26,0,12
+Cold drink 750ml,Beverages,btl,120,0,2026-09-27,6,27,0,11
+Cold drink 750ml,Beverages,btl,120,0,2026-09-28,0,28,0,9
+Cold drink 750ml,Beverages,btl,120,0,2026-09-29,1,29,0,6
+Cold drink 750ml,Beverages,btl,120,0,2026-09-30,2,30,0,8
+Cold drink 750ml,Beverages,btl,120,0,2026-10-01,3,1,0,7
+Cold drink 750ml,Beverages,btl,120,0,2026-10-02,4,2,0,10
+Cold drink 750ml,Beverages,btl,120,0,2026-10-03,5,3,0,10
+Cold drink 750ml,Beverages,btl,120,0,2026-10-04,6,4,0,14
+Cold drink 750ml,Beverages,btl,120,0,2026-10-05,0,5,0,11
+Cold drink 750ml,Beverages,btl,120,0,2026-10-06,1,6,0,5
+Cold drink 750ml,Beverages,btl,120,0,2026-10-07,2,7,0,6
+Cold drink 750ml,Beverages,btl,120,0,2026-10-08,3,8,0,6
+Cold drink 750ml,Beverages,btl,120,0,2026-10-09,4,9,0,9
+Cold drink 750ml,Beverages,btl,120,0,2026-10-10,5,10,0,12
+Cold drink 750ml,Beverages,btl,120,0,2026-10-11,6,11,0,13
+Cold drink 750ml,Beverages,btl,120,0,2026-10-12,0,12,0,8
+Cold drink 750ml,Beverages,btl,120,0,2026-10-13,1,13,0,9
+Cold drink 750ml,Beverages,btl,120,0,2026-10-14,2,14,0,6
+Cold drink 750ml,Beverages,btl,120,0,2026-10-15,3,15,0,9
+Cold drink 750ml,Beverages,btl,120,0,2026-10-16,4,16,0,7
+Cold drink 750ml,Beverages,btl,120,0,2026-10-17,5,17,0,5
+Cold drink 750ml,Beverages,btl,120,0,2026-10-18,6,18,0,16
+Cold drink 750ml,Beverages,btl,120,0,2026-10-19,0,19,0,10
+Cold drink 750ml,Beverages,btl,120,0,2026-10-20,1,20,1,7
+Cold drink 750ml,Beverages,btl,120,0,2026-10-21,2,21,1,9
+Cold drink 750ml,Beverages,btl,120,0,2026-10-22,3,22,0,7
+Cold drink 750ml,Beverages,btl,120,0,2026-10-23,4,23,0,8
+Cold drink 750ml,Beverages,btl,120,0,2026-10-24,5,24,0,7
+Cold drink 750ml,Beverages,btl,120,0,2026-10-25,6,25,0,10
+Cold drink 750ml,Beverages,btl,120,0,2026-10-26,0,26,0,10
+Cold drink 750ml,Beverages,btl,120,0,2026-10-27,1,27,0,8
+Cold drink 750ml,Beverages,btl,120,0,2026-10-28,2,28,0,10
+Cold drink 750ml,Beverages,btl,120,0,2026-10-29,3,29,0,9
+Cold drink 750ml,Beverages,btl,120,0,2026-10-30,4,30,0,13
+Cold drink 750ml,Beverages,btl,120,0,2026-10-31,5,31,0,10
+Cold drink 750ml,Beverages,btl,120,0,2026-11-01,6,1,0,14
+Cold drink 750ml,Beverages,btl,120,0,2026-11-02,0,2,0,7
+Cold drink 750ml,Beverages,btl,120,0,2026-11-03,1,3,0,7
+Cold drink 750ml,Beverages,btl,120,0,2026-11-04,2,4,0,11
+Cold drink 750ml,Beverages,btl,120,0,2026-11-05,3,5,0,8
+Cold drink 750ml,Beverages,btl,120,0,2026-11-06,4,6,0,9
+Cold drink 750ml,Beverages,btl,120,0,2026-11-07,5,7,0,10
+Cold drink 750ml,Beverages,btl,120,0,2026-11-08,6,8,1,11
+Cold drink 750ml,Beverages,btl,120,0,2026-11-09,0,9,1,9
+Cold drink 750ml,Beverages,btl,120,0,2026-11-10,1,10,0,6
+Cold drink 750ml,Beverages,btl,120,0,2026-11-11,2,11,0,7
+Cold drink 750ml,Beverages,btl,120,0,2026-11-12,3,12,0,8
+Cold drink 750ml,Beverages,btl,120,0,2026-11-13,4,13,0,9
+Cold drink 750ml,Beverages,btl,120,0,2026-11-14,5,14,0,9
+Cold drink 750ml,Beverages,btl,120,0,2026-11-15,6,15,0,9
+Cold drink 750ml,Beverages,btl,120,0,2026-11-16,0,16,0,9
+Cold drink 750ml,Beverages,btl,120,0,2026-11-17,1,17,0,7
+Cold drink 750ml,Beverages,btl,120,0,2026-11-18,2,18,0,9
+Cold drink 750ml,Beverages,btl,120,0,2026-11-19,3,19,0,11
+Cold drink 750ml,Beverages,btl,120,0,2026-11-20,4,20,0,9
+Cold drink 750ml,Beverages,btl,120,0,2026-11-21,5,21,0,10
+Cold drink 750ml,Beverages,btl,120,0,2026-11-22,6,22,0,11
+Cold drink 750ml,Beverages,btl,120,0,2026-11-23,0,23,0,7
+Cold drink 750ml,Beverages,btl,120,0,2026-11-24,1,24,0,6
+Cold drink 750ml,Beverages,btl,120,0,2026-11-25,2,25,0,6
+Cold drink 750ml,Beverages,btl,120,0,2026-11-26,3,26,0,8
+Cold drink 750ml,Beverages,btl,120,0,2026-11-27,4,27,0,9
+Cold drink 750ml,Beverages,btl,120,0,2026-11-28,5,28,0,12
+Cold drink 750ml,Beverages,btl,120,0,2026-11-29,6,29,0,12
+Cold drink 750ml,Beverages,btl,120,0,2026-11-30,0,30,0,9
+Cold drink 750ml,Beverages,btl,120,0,2026-12-01,1,1,0,7
+Cold drink 750ml,Beverages,btl,120,0,2026-12-02,2,2,0,11
+Cold drink 750ml,Beverages,btl,120,0,2026-12-03,3,3,0,10
+Cold drink 750ml,Beverages,btl,120,0,2026-12-04,4,4,0,13
+Cold drink 750ml,Beverages,btl,120,0,2026-12-05,5,5,0,13
+Cold drink 750ml,Beverages,btl,120,0,2026-12-06,6,6,0,14
+Cold drink 750ml,Beverages,btl,120,0,2026-12-07,0,7,0,8
+Cold drink 750ml,Beverages,btl,120,0,2026-12-08,1,8,0,8
+Cold drink 750ml,Beverages,btl,120,0,2026-12-09,2,9,0,10
+Cold drink 750ml,Beverages,btl,120,0,2026-12-10,3,10,0,6
+Cold drink 750ml,Beverages,btl,120,0,2026-12-11,4,11,0,10
+Cold drink 750ml,Beverages,btl,120,0,2026-12-12,5,12,0,12
+Water 1L,Beverages,btl,180,0,2026-09-20,6,20,0,16
+Water 1L,Beverages,btl,180,0,2026-09-21,0,21,0,13
+Water 1L,Beverages,btl,180,0,2026-09-22,1,22,0,12
+Water 1L,Beverages,btl,180,0,2026-09-23,2,23,0,9
+Water 1L,Beverages,btl,180,0,2026-09-24,3,24,0,11
+Water 1L,Beverages,btl,180,0,2026-09-25,4,25,0,10
+Water 1L,Beverages,btl,180,0,2026-09-26,5,26,0,13
+Water 1L,Beverages,btl,180,0,2026-09-27,6,27,0,15
+Water 1L,Beverages,btl,180,0,2026-09-28,0,28,0,13
+Water 1L,Beverages,btl,180,0,2026-09-29,1,29,0,11
+Water 1L,Beverages,btl,180,0,2026-09-30,2,30,0,12
+Water 1L,Beverages,btl,180,0,2026-10-01,3,1,0,10
+Water 1L,Beverages,btl,180,0,2026-10-02,4,2,0,18
+Water 1L,Beverages,btl,180,0,2026-10-03,5,3,0,19
+Water 1L,Beverages,btl,180,0,2026-10-04,6,4,0,20
+Water 1L,Beverages,btl,180,0,2026-10-05,0,5,0,13
+Water 1L,Beverages,btl,180,0,2026-10-06,1,6,0,10
+Water 1L,Beverages,btl,180,0,2026-10-07,2,7,0,11
+Water 1L,Beverages,btl,180,0,2026-10-08,3,8,0,11
+Water 1L,Beverages,btl,180,0,2026-10-09,4,9,0,8
+Water 1L,Beverages,btl,180,0,2026-10-10,5,10,0,15
+Water 1L,Beverages,btl,180,0,2026-10-11,6,11,0,22
+Water 1L,Beverages,btl,180,0,2026-10-12,0,12,0,8
+Water 1L,Beverages,btl,180,0,2026-10-13,1,13,0,11
+Water 1L,Beverages,btl,180,0,2026-10-14,2,14,0,11
+Water 1L,Beverages,btl,180,0,2026-10-15,3,15,0,10
+Water 1L,Beverages,btl,180,0,2026-10-16,4,16,0,14
+Water 1L,Beverages,btl,180,0,2026-10-17,5,17,0,11
+Water 1L,Beverages,btl,180,0,2026-10-18,6,18,0,15
+Water 1L,Beverages,btl,180,0,2026-10-19,0,19,0,14
+Water 1L,Beverages,btl,180,0,2026-10-20,1,20,1,10
+Water 1L,Beverages,btl,180,0,2026-10-21,2,21,1,10
+Water 1L,Beverages,btl,180,0,2026-10-22,3,22,0,11
+Water 1L,Beverages,btl,180,0,2026-10-23,4,23,0,10
+Water 1L,Beverages,btl,180,0,2026-10-24,5,24,0,16
+Water 1L,Beverages,btl,180,0,2026-10-25,6,25,0,13
+Water 1L,Beverages,btl,180,0,2026-10-26,0,26,0,15
+Water 1L,Beverages,btl,180,0,2026-10-27,1,27,0,9
+Water 1L,Beverages,btl,180,0,2026-10-28,2,28,0,13
+Water 1L,Beverages,btl,180,0,2026-10-29,3,29,0,12
+Water 1L,Beverages,btl,180,0,2026-10-30,4,30,0,7
+Water 1L,Beverages,btl,180,0,2026-10-31,5,31,0,15
+Water 1L,Beverages,btl,180,0,2026-11-01,6,1,0,15
+Water 1L,Beverages,btl,180,0,2026-11-02,0,2,0,13
+Water 1L,Beverages,btl,180,0,2026-11-03,1,3,0,15
+Water 1L,Beverages,btl,180,0,2026-11-04,2,4,0,10
+Water 1L,Beverages,btl,180,0,2026-11-05,3,5,0,10
+Water 1L,Beverages,btl,180,0,2026-11-06,4,6,0,14
+Water 1L,Beverages,btl,180,0,2026-11-07,5,7,0,13
+Water 1L,Beverages,btl,180,0,2026-11-08,6,8,1,20
+Water 1L,Beverages,btl,180,0,2026-11-09,0,9,1,12
+Water 1L,Beverages,btl,180,0,2026-11-10,1,10,0,8
+Water 1L,Beverages,btl,180,0,2026-11-11,2,11,0,10
+Water 1L,Beverages,btl,180,0,2026-11-12,3,12,0,13
+Water 1L,Beverages,btl,180,0,2026-11-13,4,13,0,13
+Water 1L,Beverages,btl,180,0,2026-11-14,5,14,0,13
+Water 1L,Beverages,btl,180,0,2026-11-15,6,15,0,15
+Water 1L,Beverages,btl,180,0,2026-11-16,0,16,0,11
+Water 1L,Beverages,btl,180,0,2026-11-17,1,17,0,9
+Water 1L,Beverages,btl,180,0,2026-11-18,2,18,0,13
+Water 1L,Beverages,btl,180,0,2026-11-19,3,19,0,10
+Water 1L,Beverages,btl,180,0,2026-11-20,4,20,0,9
+Water 1L,Beverages,btl,180,0,2026-11-21,5,21,0,12
+Water 1L,Beverages,btl,180,0,2026-11-22,6,22,0,17
+Water 1L,Beverages,btl,180,0,2026-11-23,0,23,0,12
+Water 1L,Beverages,btl,180,0,2026-11-24,1,24,0,10
+Water 1L,Beverages,btl,180,0,2026-11-25,2,25,0,9
+Water 1L,Beverages,btl,180,0,2026-11-26,3,26,0,12
+Water 1L,Beverages,btl,180,0,2026-11-27,4,27,0,9
+Water 1L,Beverages,btl,180,0,2026-11-28,5,28,0,12
+Water 1L,Beverages,btl,180,0,2026-11-29,6,29,0,19
+Water 1L,Beverages,btl,180,0,2026-11-30,0,30,0,12
+Water 1L,Beverages,btl,180,0,2026-12-01,1,1,0,13
+Water 1L,Beverages,btl,180,0,2026-12-02,2,2,0,15
+Water 1L,Beverages,btl,180,0,2026-12-03,3,3,0,14
+Water 1L,Beverages,btl,180,0,2026-12-04,4,4,0,14
+Water 1L,Beverages,btl,180,0,2026-12-05,5,5,0,22
+Water 1L,Beverages,btl,180,0,2026-12-06,6,6,0,16
+Water 1L,Beverages,btl,180,0,2026-12-07,0,7,0,11
+Water 1L,Beverages,btl,180,0,2026-12-08,1,8,0,11
+Water 1L,Beverages,btl,180,0,2026-12-09,2,9,0,11
+Water 1L,Beverages,btl,180,0,2026-12-10,3,10,0,9
+Water 1L,Beverages,btl,180,0,2026-12-11,4,11,0,11
+Water 1L,Beverages,btl,180,0,2026-12-12,5,12,0,13
+Juice 200ml,Beverages,pkt,90,0,2026-09-20,6,20,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-09-21,0,21,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-09-22,1,22,0,4
+Juice 200ml,Beverages,pkt,90,0,2026-09-23,2,23,0,4
+Juice 200ml,Beverages,pkt,90,0,2026-09-24,3,24,0,3
+Juice 200ml,Beverages,pkt,90,0,2026-09-25,4,25,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-09-26,5,26,0,7
+Juice 200ml,Beverages,pkt,90,0,2026-09-27,6,27,0,8
+Juice 200ml,Beverages,pkt,90,0,2026-09-28,0,28,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-09-29,1,29,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-09-30,2,30,0,4
+Juice 200ml,Beverages,pkt,90,0,2026-10-01,3,1,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-10-02,4,2,0,8
+Juice 200ml,Beverages,pkt,90,0,2026-10-03,5,3,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-10-04,6,4,0,7
+Juice 200ml,Beverages,pkt,90,0,2026-10-05,0,5,0,7
+Juice 200ml,Beverages,pkt,90,0,2026-10-06,1,6,0,4
+Juice 200ml,Beverages,pkt,90,0,2026-10-07,2,7,0,4
+Juice 200ml,Beverages,pkt,90,0,2026-10-08,3,8,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-10-09,4,9,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-10-10,5,10,0,4
+Juice 200ml,Beverages,pkt,90,0,2026-10-11,6,11,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-10-12,0,12,0,4
+Juice 200ml,Beverages,pkt,90,0,2026-10-13,1,13,0,4
+Juice 200ml,Beverages,pkt,90,0,2026-10-14,2,14,0,4
+Juice 200ml,Beverages,pkt,90,0,2026-10-15,3,15,0,4
+Juice 200ml,Beverages,pkt,90,0,2026-10-16,4,16,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-10-17,5,17,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-10-18,6,18,0,7
+Juice 200ml,Beverages,pkt,90,0,2026-10-19,0,19,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-10-20,1,20,1,4
+Juice 200ml,Beverages,pkt,90,0,2026-10-21,2,21,1,5
+Juice 200ml,Beverages,pkt,90,0,2026-10-22,3,22,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-10-23,4,23,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-10-24,5,24,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-10-25,6,25,0,7
+Juice 200ml,Beverages,pkt,90,0,2026-10-26,0,26,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-10-27,1,27,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-10-28,2,28,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-10-29,3,29,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-10-30,4,30,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-10-31,5,31,0,8
+Juice 200ml,Beverages,pkt,90,0,2026-11-01,6,1,0,7
+Juice 200ml,Beverages,pkt,90,0,2026-11-02,0,2,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-11-03,1,3,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-11-04,2,4,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-11-05,3,5,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-11-06,4,6,0,7
+Juice 200ml,Beverages,pkt,90,0,2026-11-07,5,7,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-11-08,6,8,1,7
+Juice 200ml,Beverages,pkt,90,0,2026-11-09,0,9,1,5
+Juice 200ml,Beverages,pkt,90,0,2026-11-10,1,10,0,4
+Juice 200ml,Beverages,pkt,90,0,2026-11-11,2,11,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-11-12,3,12,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-11-13,4,13,0,7
+Juice 200ml,Beverages,pkt,90,0,2026-11-14,5,14,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-11-15,6,15,0,8
+Juice 200ml,Beverages,pkt,90,0,2026-11-16,0,16,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-11-17,1,17,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-11-18,2,18,0,4
+Juice 200ml,Beverages,pkt,90,0,2026-11-19,3,19,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-11-20,4,20,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-11-21,5,21,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-11-22,6,22,0,4
+Juice 200ml,Beverages,pkt,90,0,2026-11-23,0,23,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-11-24,1,24,0,4
+Juice 200ml,Beverages,pkt,90,0,2026-11-25,2,25,0,4
+Juice 200ml,Beverages,pkt,90,0,2026-11-26,3,26,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-11-27,4,27,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-11-28,5,28,0,7
+Juice 200ml,Beverages,pkt,90,0,2026-11-29,6,29,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-11-30,0,30,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-12-01,1,1,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-12-02,2,2,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-12-03,3,3,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-12-04,4,4,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-12-05,5,5,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-12-06,6,6,0,7
+Juice 200ml,Beverages,pkt,90,0,2026-12-07,0,7,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-12-08,1,8,0,4
+Juice 200ml,Beverages,pkt,90,0,2026-12-09,2,9,0,6
+Juice 200ml,Beverages,pkt,90,0,2026-12-10,3,10,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-12-11,4,11,0,5
+Juice 200ml,Beverages,pkt,90,0,2026-12-12,5,12,0,7
+Biscuits,Snacks,pkt,120,0,2026-09-20,6,20,0,14
+Biscuits,Snacks,pkt,120,0,2026-09-21,0,21,0,10
+Biscuits,Snacks,pkt,120,0,2026-09-22,1,22,0,10
+Biscuits,Snacks,pkt,120,0,2026-09-23,2,23,0,12
+Biscuits,Snacks,pkt,120,0,2026-09-24,3,24,0,13
+Biscuits,Snacks,pkt,120,0,2026-09-25,4,25,0,13
+Biscuits,Snacks,pkt,120,0,2026-09-26,5,26,0,19
+Biscuits,Snacks,pkt,120,0,2026-09-27,6,27,0,14
+Biscuits,Snacks,pkt,120,0,2026-09-28,0,28,0,18
+Biscuits,Snacks,pkt,120,0,2026-09-29,1,29,0,11
+Biscuits,Snacks,pkt,120,0,2026-09-30,2,30,0,13
+Biscuits,Snacks,pkt,120,0,2026-10-01,3,1,0,15
+Biscuits,Snacks,pkt,120,0,2026-10-02,4,2,0,14
+Biscuits,Snacks,pkt,120,0,2026-10-03,5,3,0,16
+Biscuits,Snacks,pkt,120,0,2026-10-04,6,4,0,19
+Biscuits,Snacks,pkt,120,0,2026-10-05,0,5,0,17
+Biscuits,Snacks,pkt,120,0,2026-10-06,1,6,0,14
+Biscuits,Snacks,pkt,120,0,2026-10-07,2,7,0,14
+Biscuits,Snacks,pkt,120,0,2026-10-08,3,8,0,11
+Biscuits,Snacks,pkt,120,0,2026-10-09,4,9,0,13
+Biscuits,Snacks,pkt,120,0,2026-10-10,5,10,0,14
+Biscuits,Snacks,pkt,120,0,2026-10-11,6,11,0,20
+Biscuits,Snacks,pkt,120,0,2026-10-12,0,12,0,10
+Biscuits,Snacks,pkt,120,0,2026-10-13,1,13,0,15
+Biscuits,Snacks,pkt,120,0,2026-10-14,2,14,0,12
+Biscuits,Snacks,pkt,120,0,2026-10-15,3,15,0,12
+Biscuits,Snacks,pkt,120,0,2026-10-16,4,16,0,15
+Biscuits,Snacks,pkt,120,0,2026-10-17,5,17,0,19
+Biscuits,Snacks,pkt,120,0,2026-10-18,6,18,0,19
+Biscuits,Snacks,pkt,120,0,2026-10-19,0,19,0,17
+Biscuits,Snacks,pkt,120,0,2026-10-20,1,20,1,15
+Biscuits,Snacks,pkt,120,0,2026-10-21,2,21,1,18
+Biscuits,Snacks,pkt,120,0,2026-10-22,3,22,0,16
+Biscuits,Snacks,pkt,120,0,2026-10-23,4,23,0,14
+Biscuits,Snacks,pkt,120,0,2026-10-24,5,24,0,20
+Biscuits,Snacks,pkt,120,0,2026-10-25,6,25,0,19
+Biscuits,Snacks,pkt,120,0,2026-10-26,0,26,0,17
+Biscuits,Snacks,pkt,120,0,2026-10-27,1,27,0,12
+Biscuits,Snacks,pkt,120,0,2026-10-28,2,28,0,14
+Biscuits,Snacks,pkt,120,0,2026-10-29,3,29,0,17
+Biscuits,Snacks,pkt,120,0,2026-10-30,4,30,0,13
+Biscuits,Snacks,pkt,120,0,2026-10-31,5,31,0,21
+Biscuits,Snacks,pkt,120,0,2026-11-01,6,1,0,24
+Biscuits,Snacks,pkt,120,0,2026-11-02,0,2,0,18
+Biscuits,Snacks,pkt,120,0,2026-11-03,1,3,0,10
+Biscuits,Snacks,pkt,120,0,2026-11-04,2,4,0,16
+Biscuits,Snacks,pkt,120,0,2026-11-05,3,5,0,18
+Biscuits,Snacks,pkt,120,0,2026-11-06,4,6,0,13
+Biscuits,Snacks,pkt,120,0,2026-11-07,5,7,0,17
+Biscuits,Snacks,pkt,120,0,2026-11-08,6,8,1,13
+Biscuits,Snacks,pkt,120,0,2026-11-09,0,9,1,18
+Biscuits,Snacks,pkt,120,0,2026-11-10,1,10,0,11
+Biscuits,Snacks,pkt,120,0,2026-11-11,2,11,0,15
+Biscuits,Snacks,pkt,120,0,2026-11-12,3,12,0,9
+Biscuits,Snacks,pkt,120,0,2026-11-13,4,13,0,16
+Biscuits,Snacks,pkt,120,0,2026-11-14,5,14,0,16
+Biscuits,Snacks,pkt,120,0,2026-11-15,6,15,0,21
+Biscuits,Snacks,pkt,120,0,2026-11-16,0,16,0,12
+Biscuits,Snacks,pkt,120,0,2026-11-17,1,17,0,11
+Biscuits,Snacks,pkt,120,0,2026-11-18,2,18,0,18
+Biscuits,Snacks,pkt,120,0,2026-11-19,3,19,0,12
+Biscuits,Snacks,pkt,120,0,2026-11-20,4,20,0,13
+Biscuits,Snacks,pkt,120,0,2026-11-21,5,21,0,16
+Biscuits,Snacks,pkt,120,0,2026-11-22,6,22,0,15
+Biscuits,Snacks,pkt,120,0,2026-11-23,0,23,0,17
+Biscuits,Snacks,pkt,120,0,2026-11-24,1,24,0,16
+Biscuits,Snacks,pkt,120,0,2026-11-25,2,25,0,12
+Biscuits,Snacks,pkt,120,0,2026-11-26,3,26,0,11
+Biscuits,Snacks,pkt,120,0,2026-11-27,4,27,0,19
+Biscuits,Snacks,pkt,120,0,2026-11-28,5,28,0,22
+Biscuits,Snacks,pkt,120,0,2026-11-29,6,29,0,24
+Biscuits,Snacks,pkt,120,0,2026-11-30,0,30,0,19
+Biscuits,Snacks,pkt,120,0,2026-12-01,1,1,0,13
+Biscuits,Snacks,pkt,120,0,2026-12-02,2,2,0,15
+Biscuits,Snacks,pkt,120,0,2026-12-03,3,3,0,13
+Biscuits,Snacks,pkt,120,0,2026-12-04,4,4,0,14
+Biscuits,Snacks,pkt,120,0,2026-12-05,5,5,0,23
+Biscuits,Snacks,pkt,120,0,2026-12-06,6,6,0,16
+Biscuits,Snacks,pkt,120,0,2026-12-07,0,7,0,20
+Biscuits,Snacks,pkt,120,0,2026-12-08,1,8,0,13
+Biscuits,Snacks,pkt,120,0,2026-12-09,2,9,0,12
+Biscuits,Snacks,pkt,120,0,2026-12-10,3,10,0,15
+Biscuits,Snacks,pkt,120,0,2026-12-11,4,11,0,18
+Biscuits,Snacks,pkt,120,0,2026-12-12,5,12,0,18
+Chips,Snacks,pkt,90,0,2026-09-20,6,20,0,10
+Chips,Snacks,pkt,90,0,2026-09-21,0,21,0,10
+Chips,Snacks,pkt,90,0,2026-09-22,1,22,0,10
+Chips,Snacks,pkt,90,0,2026-09-23,2,23,0,8
+Chips,Snacks,pkt,90,0,2026-09-24,3,24,0,7
+Chips,Snacks,pkt,90,0,2026-09-25,4,25,0,11
+Chips,Snacks,pkt,90,0,2026-09-26,5,26,0,12
+Chips,Snacks,pkt,90,0,2026-09-27,6,27,0,11
+Chips,Snacks,pkt,90,0,2026-09-28,0,28,0,10
+Chips,Snacks,pkt,90,0,2026-09-29,1,29,0,8
+Chips,Snacks,pkt,90,0,2026-09-30,2,30,0,10
+Chips,Snacks,pkt,90,0,2026-10-01,3,1,0,11
+Chips,Snacks,pkt,90,0,2026-10-02,4,2,0,13
+Chips,Snacks,pkt,90,0,2026-10-03,5,3,0,14
+Chips,Snacks,pkt,90,0,2026-10-04,6,4,0,11
+Chips,Snacks,pkt,90,0,2026-10-05,0,5,0,12
+Chips,Snacks,pkt,90,0,2026-10-06,1,6,0,9
+Chips,Snacks,pkt,90,0,2026-10-07,2,7,0,9
+Chips,Snacks,pkt,90,0,2026-10-08,3,8,0,10
+Chips,Snacks,pkt,90,0,2026-10-09,4,9,0,8
+Chips,Snacks,pkt,90,0,2026-10-10,5,10,0,9
+Chips,Snacks,pkt,90,0,2026-10-11,6,11,0,14
+Chips,Snacks,pkt,90,0,2026-10-12,0,12,0,8
+Chips,Snacks,pkt,90,0,2026-10-13,1,13,0,5
+Chips,Snacks,pkt,90,0,2026-10-14,2,14,0,10
+Chips,Snacks,pkt,90,0,2026-10-15,3,15,0,8
+Chips,Snacks,pkt,90,0,2026-10-16,4,16,0,9
+Chips,Snacks,pkt,90,0,2026-10-17,5,17,0,8
+Chips,Snacks,pkt,90,0,2026-10-18,6,18,0,9
+Chips,Snacks,pkt,90,0,2026-10-19,0,19,0,8
+Chips,Snacks,pkt,90,0,2026-10-20,1,20,1,8
+Chips,Snacks,pkt,90,0,2026-10-21,2,21,1,10
+Chips,Snacks,pkt,90,0,2026-10-22,3,22,0,5
+Chips,Snacks,pkt,90,0,2026-10-23,4,23,0,10
+Chips,Snacks,pkt,90,0,2026-10-24,5,24,0,9
+Chips,Snacks,pkt,90,0,2026-10-25,6,25,0,10
+Chips,Snacks,pkt,90,0,2026-10-26,0,26,0,12
+Chips,Snacks,pkt,90,0,2026-10-27,1,27,0,9
+Chips,Snacks,pkt,90,0,2026-10-28,2,28,0,7
+Chips,Snacks,pkt,90,0,2026-10-29,3,29,0,13
+Chips,Snacks,pkt,90,0,2026-10-30,4,30,0,9
+Chips,Snacks,pkt,90,0,2026-10-31,5,31,0,13
+Chips,Snacks,pkt,90,0,2026-11-01,6,1,0,15
+Chips,Snacks,pkt,90,0,2026-11-02,0,2,0,14
+Chips,Snacks,pkt,90,0,2026-11-03,1,3,0,9
+Chips,Snacks,pkt,90,0,2026-11-04,2,4,0,12
+Chips,Snacks,pkt,90,0,2026-11-05,3,5,0,9
+Chips,Snacks,pkt,90,0,2026-11-06,4,6,0,11
+Chips,Snacks,pkt,90,0,2026-11-07,5,7,0,9
+Chips,Snacks,pkt,90,0,2026-11-08,6,8,1,12
+Chips,Snacks,pkt,90,0,2026-11-09,0,9,1,13
+Chips,Snacks,pkt,90,0,2026-11-10,1,10,0,8
+Chips,Snacks,pkt,90,0,2026-11-11,2,11,0,8
+Chips,Snacks,pkt,90,0,2026-11-12,3,12,0,12
+Chips,Snacks,pkt,90,0,2026-11-13,4,13,0,10
+Chips,Snacks,pkt,90,0,2026-11-14,5,14,0,9
+Chips,Snacks,pkt,90,0,2026-11-15,6,15,0,13
+Chips,Snacks,pkt,90,0,2026-11-16,0,16,0,7
+Chips,Snacks,pkt,90,0,2026-11-17,1,17,0,10
+Chips,Snacks,pkt,90,0,2026-11-18,2,18,0,10
+Chips,Snacks,pkt,90,0,2026-11-19,3,19,0,8
+Chips,Snacks,pkt,90,0,2026-11-20,4,20,0,8
+Chips,Snacks,pkt,90,0,2026-11-21,5,21,0,11
+Chips,Snacks,pkt,90,0,2026-11-22,6,22,0,12
+Chips,Snacks,pkt,90,0,2026-11-23,0,23,0,8
+Chips,Snacks,pkt,90,0,2026-11-24,1,24,0,9
+Chips,Snacks,pkt,90,0,2026-11-25,2,25,0,6
+Chips,Snacks,pkt,90,0,2026-11-26,3,26,0,9
+Chips,Snacks,pkt,90,0,2026-11-27,4,27,0,10
+Chips,Snacks,pkt,90,0,2026-11-28,5,28,0,12
+Chips,Snacks,pkt,90,0,2026-11-29,6,29,0,14
+Chips,Snacks,pkt,90,0,2026-11-30,0,30,0,8
+Chips,Snacks,pkt,90,0,2026-12-01,1,1,0,11
+Chips,Snacks,pkt,90,0,2026-12-02,2,2,0,10
+Chips,Snacks,pkt,90,0,2026-12-03,3,3,0,9
+Chips,Snacks,pkt,90,0,2026-12-04,4,4,0,9
+Chips,Snacks,pkt,90,0,2026-12-05,5,5,0,11
+Chips,Snacks,pkt,90,0,2026-12-06,6,6,0,13
+Chips,Snacks,pkt,90,0,2026-12-07,0,7,0,8
+Chips,Snacks,pkt,90,0,2026-12-08,1,8,0,8
+Chips,Snacks,pkt,90,0,2026-12-09,2,9,0,10
+Chips,Snacks,pkt,90,0,2026-12-10,3,10,0,10
+Chips,Snacks,pkt,90,0,2026-12-11,4,11,0,12
+Chips,Snacks,pkt,90,0,2026-12-12,5,12,0,10
+Namkeen 200g,Snacks,pkt,60,0,2026-09-20,6,20,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-09-21,0,21,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-09-22,1,22,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-09-23,2,23,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-09-24,3,24,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-09-25,4,25,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-09-26,5,26,0,8
+Namkeen 200g,Snacks,pkt,60,0,2026-09-27,6,27,0,8
+Namkeen 200g,Snacks,pkt,60,0,2026-09-28,0,28,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-09-29,1,29,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-09-30,2,30,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-10-01,3,1,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-10-02,4,2,0,7
+Namkeen 200g,Snacks,pkt,60,0,2026-10-03,5,3,0,7
+Namkeen 200g,Snacks,pkt,60,0,2026-10-04,6,4,0,10
+Namkeen 200g,Snacks,pkt,60,0,2026-10-05,0,5,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-10-06,1,6,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-10-07,2,7,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-10-08,3,8,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-10-09,4,9,0,7
+Namkeen 200g,Snacks,pkt,60,0,2026-10-10,5,10,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-10-11,6,11,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-10-12,0,12,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-10-13,1,13,0,4
+Namkeen 200g,Snacks,pkt,60,0,2026-10-14,2,14,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-10-15,3,15,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-10-16,4,16,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-10-17,5,17,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-10-18,6,18,0,7
+Namkeen 200g,Snacks,pkt,60,0,2026-10-19,0,19,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-10-20,1,20,1,7
+Namkeen 200g,Snacks,pkt,60,0,2026-10-21,2,21,1,5
+Namkeen 200g,Snacks,pkt,60,0,2026-10-22,3,22,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-10-23,4,23,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-10-24,5,24,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-10-25,6,25,0,7
+Namkeen 200g,Snacks,pkt,60,0,2026-10-26,0,26,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-10-27,1,27,0,3
+Namkeen 200g,Snacks,pkt,60,0,2026-10-28,2,28,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-10-29,3,29,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-10-30,4,30,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-10-31,5,31,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-11-01,6,1,0,10
+Namkeen 200g,Snacks,pkt,60,0,2026-11-02,0,2,0,7
+Namkeen 200g,Snacks,pkt,60,0,2026-11-03,1,3,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-11-04,2,4,0,7
+Namkeen 200g,Snacks,pkt,60,0,2026-11-05,3,5,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-11-06,4,6,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-11-07,5,7,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-11-08,6,8,1,8
+Namkeen 200g,Snacks,pkt,60,0,2026-11-09,0,9,1,6
+Namkeen 200g,Snacks,pkt,60,0,2026-11-10,1,10,0,4
+Namkeen 200g,Snacks,pkt,60,0,2026-11-11,2,11,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-11-12,3,12,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-11-13,4,13,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-11-14,5,14,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-11-15,6,15,0,7
+Namkeen 200g,Snacks,pkt,60,0,2026-11-16,0,16,0,4
+Namkeen 200g,Snacks,pkt,60,0,2026-11-17,1,17,0,4
+Namkeen 200g,Snacks,pkt,60,0,2026-11-18,2,18,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-11-19,3,19,0,4
+Namkeen 200g,Snacks,pkt,60,0,2026-11-20,4,20,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-11-21,5,21,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-11-22,6,22,0,9
+Namkeen 200g,Snacks,pkt,60,0,2026-11-23,0,23,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-11-24,1,24,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-11-25,2,25,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-11-26,3,26,0,7
+Namkeen 200g,Snacks,pkt,60,0,2026-11-27,4,27,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-11-28,5,28,0,7
+Namkeen 200g,Snacks,pkt,60,0,2026-11-29,6,29,0,8
+Namkeen 200g,Snacks,pkt,60,0,2026-11-30,0,30,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-12-01,1,1,0,7
+Namkeen 200g,Snacks,pkt,60,0,2026-12-02,2,2,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-12-03,3,3,0,8
+Namkeen 200g,Snacks,pkt,60,0,2026-12-04,4,4,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-12-05,5,5,0,8
+Namkeen 200g,Snacks,pkt,60,0,2026-12-06,6,6,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-12-07,0,7,0,7
+Namkeen 200g,Snacks,pkt,60,0,2026-12-08,1,8,0,4
+Namkeen 200g,Snacks,pkt,60,0,2026-12-09,2,9,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-12-10,3,10,0,5
+Namkeen 200g,Snacks,pkt,60,0,2026-12-11,4,11,0,6
+Namkeen 200g,Snacks,pkt,60,0,2026-12-12,5,12,0,5
+Chocolate,Snacks,bar,180,0,2026-09-20,6,20,0,9
+Chocolate,Snacks,bar,180,0,2026-09-21,0,21,0,6
+Chocolate,Snacks,bar,180,0,2026-09-22,1,22,0,6
+Chocolate,Snacks,bar,180,0,2026-09-23,2,23,0,6
+Chocolate,Snacks,bar,180,0,2026-09-24,3,24,0,6
+Chocolate,Snacks,bar,180,0,2026-09-25,4,25,0,6
+Chocolate,Snacks,bar,180,0,2026-09-26,5,26,0,9
+Chocolate,Snacks,bar,180,0,2026-09-27,6,27,0,9
+Chocolate,Snacks,bar,180,0,2026-09-28,0,28,0,9
+Chocolate,Snacks,bar,180,0,2026-09-29,1,29,0,9
+Chocolate,Snacks,bar,180,0,2026-09-30,2,30,0,5
+Chocolate,Snacks,bar,180,0,2026-10-01,3,1,0,8
+Chocolate,Snacks,bar,180,0,2026-10-02,4,2,0,8
+Chocolate,Snacks,bar,180,0,2026-10-03,5,3,0,11
+Chocolate,Snacks,bar,180,0,2026-10-04,6,4,0,9
+Chocolate,Snacks,bar,180,0,2026-10-05,0,5,0,9
+Chocolate,Snacks,bar,180,0,2026-10-06,1,6,0,5
+Chocolate,Snacks,bar,180,0,2026-10-07,2,7,0,7
+Chocolate,Snacks,bar,180,0,2026-10-08,3,8,0,7
+Chocolate,Snacks,bar,180,0,2026-10-09,4,9,0,7
+Chocolate,Snacks,bar,180,0,2026-10-10,5,10,0,9
+Chocolate,Snacks,bar,180,0,2026-10-11,6,11,0,9
+Chocolate,Snacks,bar,180,0,2026-10-12,0,12,0,5
+Chocolate,Snacks,bar,180,0,2026-10-13,1,13,0,7
+Chocolate,Snacks,bar,180,0,2026-10-14,2,14,0,7
+Chocolate,Snacks,bar,180,0,2026-10-15,3,15,0,6
+Chocolate,Snacks,bar,180,0,2026-10-16,4,16,0,8
+Chocolate,Snacks,bar,180,0,2026-10-17,5,17,0,10
+Chocolate,Snacks,bar,180,0,2026-10-18,6,18,0,8
+Chocolate,Snacks,bar,180,0,2026-10-19,0,19,0,6
+Chocolate,Snacks,bar,180,0,2026-10-20,1,20,1,10
+Chocolate,Snacks,bar,180,0,2026-10-21,2,21,1,10
+Chocolate,Snacks,bar,180,0,2026-10-22,3,22,0,6
+Chocolate,Snacks,bar,180,0,2026-10-23,4,23,0,6
+Chocolate,Snacks,bar,180,0,2026-10-24,5,24,0,7
+Chocolate,Snacks,bar,180,0,2026-10-25,6,25,0,8
+Chocolate,Snacks,bar,180,0,2026-10-26,0,26,0,6
+Chocolate,Snacks,bar,180,0,2026-10-27,1,27,0,7
+Chocolate,Snacks,bar,180,0,2026-10-28,2,28,0,6
+Chocolate,Snacks,bar,180,0,2026-10-29,3,29,0,6
+Chocolate,Snacks,bar,180,0,2026-10-30,4,30,0,9
+Chocolate,Snacks,bar,180,0,2026-10-31,5,31,0,8
+Chocolate,Snacks,bar,180,0,2026-11-01,6,1,0,11
+Chocolate,Snacks,bar,180,0,2026-11-02,0,2,0,10
+Chocolate,Snacks,bar,180,0,2026-11-03,1,3,0,9
+Chocolate,Snacks,bar,180,0,2026-11-04,2,4,0,7
+Chocolate,Snacks,bar,180,0,2026-11-05,3,5,0,8
+Chocolate,Snacks,bar,180,0,2026-11-06,4,6,0,6
+Chocolate,Snacks,bar,180,0,2026-11-07,5,7,0,10
+Chocolate,Snacks,bar,180,0,2026-11-08,6,8,1,13
+Chocolate,Snacks,bar,180,0,2026-11-09,0,9,1,8
+Chocolate,Snacks,bar,180,0,2026-11-10,1,10,0,6
+Chocolate,Snacks,bar,180,0,2026-11-11,2,11,0,7
+Chocolate,Snacks,bar,180,0,2026-11-12,3,12,0,7
+Chocolate,Snacks,bar,180,0,2026-11-13,4,13,0,9
+Chocolate,Snacks,bar,180,0,2026-11-14,5,14,0,10
+Chocolate,Snacks,bar,180,0,2026-11-15,6,15,0,8
+Chocolate,Snacks,bar,180,0,2026-11-16,0,16,0,7
+Chocolate,Snacks,bar,180,0,2026-11-17,1,17,0,5
+Chocolate,Snacks,bar,180,0,2026-11-18,2,18,0,7
+Chocolate,Snacks,bar,180,0,2026-11-19,3,19,0,7
+Chocolate,Snacks,bar,180,0,2026-11-20,4,20,0,10
+Chocolate,Snacks,bar,180,0,2026-11-21,5,21,0,8
+Chocolate,Snacks,bar,180,0,2026-11-22,6,22,0,6
+Chocolate,Snacks,bar,180,0,2026-11-23,0,23,0,6
+Chocolate,Snacks,bar,180,0,2026-11-24,1,24,0,6
+Chocolate,Snacks,bar,180,0,2026-11-25,2,25,0,5
+Chocolate,Snacks,bar,180,0,2026-11-26,3,26,0,7
+Chocolate,Snacks,bar,180,0,2026-11-27,4,27,0,8
+Chocolate,Snacks,bar,180,0,2026-11-28,5,28,0,10
+Chocolate,Snacks,bar,180,0,2026-11-29,6,29,0,10
+Chocolate,Snacks,bar,180,0,2026-11-30,0,30,0,7
+Chocolate,Snacks,bar,180,0,2026-12-01,1,1,0,9
+Chocolate,Snacks,bar,180,0,2026-12-02,2,2,0,7
+Chocolate,Snacks,bar,180,0,2026-12-03,3,3,0,7
+Chocolate,Snacks,bar,180,0,2026-12-04,4,4,0,7
+Chocolate,Snacks,bar,180,0,2026-12-05,5,5,0,9
+Chocolate,Snacks,bar,180,0,2026-12-06,6,6,0,10
+Chocolate,Snacks,bar,180,0,2026-12-07,0,7,0,5
+Chocolate,Snacks,bar,180,0,2026-12-08,1,8,0,6
+Chocolate,Snacks,bar,180,0,2026-12-09,2,9,0,7
+Chocolate,Snacks,bar,180,0,2026-12-10,3,10,0,6
+Chocolate,Snacks,bar,180,0,2026-12-11,4,11,0,7
+Chocolate,Snacks,bar,180,0,2026-12-12,5,12,0,7
+Soap,Household,bar,730,0,2026-09-20,6,20,0,7
+Soap,Household,bar,730,0,2026-09-21,0,21,0,5
+Soap,Household,bar,730,0,2026-09-22,1,22,0,4
+Soap,Household,bar,730,0,2026-09-23,2,23,0,3
+Soap,Household,bar,730,0,2026-09-24,3,24,0,4
+Soap,Household,bar,730,0,2026-09-25,4,25,0,5
+Soap,Household,bar,730,0,2026-09-26,5,26,0,8
+Soap,Household,bar,730,0,2026-09-27,6,27,0,7
+Soap,Household,bar,730,0,2026-09-28,0,28,0,6
+Soap,Household,bar,730,0,2026-09-29,1,29,0,4
+Soap,Household,bar,730,0,2026-09-30,2,30,0,5
+Soap,Household,bar,730,0,2026-10-01,3,1,0,5
+Soap,Household,bar,730,0,2026-10-02,4,2,0,6
+Soap,Household,bar,730,0,2026-10-03,5,3,0,5
+Soap,Household,bar,730,0,2026-10-04,6,4,0,8
+Soap,Household,bar,730,0,2026-10-05,0,5,0,7
+Soap,Household,bar,730,0,2026-10-06,1,6,0,3
+Soap,Household,bar,730,0,2026-10-07,2,7,0,3
+Soap,Household,bar,730,0,2026-10-08,3,8,0,5
+Soap,Household,bar,730,0,2026-10-09,4,9,0,4
+Soap,Household,bar,730,0,2026-10-10,5,10,0,3
+Soap,Household,bar,730,0,2026-10-11,6,11,0,7
+Soap,Household,bar,730,0,2026-10-12,0,12,0,5
+Soap,Household,bar,730,0,2026-10-13,1,13,0,4
+Soap,Household,bar,730,0,2026-10-14,2,14,0,6
+Soap,Household,bar,730,0,2026-10-15,3,15,0,4
+Soap,Household,bar,730,0,2026-10-16,4,16,0,4
+Soap,Household,bar,730,0,2026-10-17,5,17,0,5
+Soap,Household,bar,730,0,2026-10-18,6,18,0,5
+Soap,Household,bar,730,0,2026-10-19,0,19,0,4
+Soap,Household,bar,730,0,2026-10-20,1,20,1,5
+Soap,Household,bar,730,0,2026-10-21,2,21,1,4
+Soap,Household,bar,730,0,2026-10-22,3,22,0,4
+Soap,Household,bar,730,0,2026-10-23,4,23,0,6
+Soap,Household,bar,730,0,2026-10-24,5,24,0,6
+Soap,Household,bar,730,0,2026-10-25,6,25,0,7
+Soap,Household,bar,730,0,2026-10-26,0,26,0,6
+Soap,Household,bar,730,0,2026-10-27,1,27,0,5
+Soap,Household,bar,730,0,2026-10-28,2,28,0,6
+Soap,Household,bar,730,0,2026-10-29,3,29,0,5
+Soap,Household,bar,730,0,2026-10-30,4,30,0,7
+Soap,Household,bar,730,0,2026-10-31,5,31,0,5
+Soap,Household,bar,730,0,2026-11-01,6,1,0,7
+Soap,Household,bar,730,0,2026-11-02,0,2,0,4
+Soap,Household,bar,730,0,2026-11-03,1,3,0,5
+Soap,Household,bar,730,0,2026-11-04,2,4,0,6
+Soap,Household,bar,730,0,2026-11-05,3,5,0,6
+Soap,Household,bar,730,0,2026-11-06,4,6,0,4
+Soap,Household,bar,730,0,2026-11-07,5,7,0,5
+Soap,Household,bar,730,0,2026-11-08,6,8,1,6
+Soap,Household,bar,730,0,2026-11-09,0,9,1,4
+Soap,Household,bar,730,0,2026-11-10,1,10,0,3
+Soap,Household,bar,730,0,2026-11-11,2,11,0,4
+Soap,Household,bar,730,0,2026-11-12,3,12,0,3
+Soap,Household,bar,730,0,2026-11-13,4,13,0,5
+Soap,Household,bar,730,0,2026-11-14,5,14,0,5
+Soap,Household,bar,730,0,2026-11-15,6,15,0,5
+Soap,Household,bar,730,0,2026-11-16,0,16,0,4
+Soap,Household,bar,730,0,2026-11-17,1,17,0,3
+Soap,Household,bar,730,0,2026-11-18,2,18,0,5
+Soap,Household,bar,730,0,2026-11-19,3,19,0,3
+Soap,Household,bar,730,0,2026-11-20,4,20,0,6
+Soap,Household,bar,730,0,2026-11-21,5,21,0,6
+Soap,Household,bar,730,0,2026-11-22,6,22,0,5
+Soap,Household,bar,730,0,2026-11-23,0,23,0,4
+Soap,Household,bar,730,0,2026-11-24,1,24,0,5
+Soap,Household,bar,730,0,2026-11-25,2,25,0,5
+Soap,Household,bar,730,0,2026-11-26,3,26,0,4
+Soap,Household,bar,730,0,2026-11-27,4,27,0,5
+Soap,Household,bar,730,0,2026-11-28,5,28,0,7
+Soap,Household,bar,730,0,2026-11-29,6,29,0,7
+Soap,Household,bar,730,0,2026-11-30,0,30,0,7
+Soap,Household,bar,730,0,2026-12-01,1,1,0,5
+Soap,Household,bar,730,0,2026-12-02,2,2,0,6
+Soap,Household,bar,730,0,2026-12-03,3,3,0,4
+Soap,Household,bar,730,0,2026-12-04,4,4,0,7
+Soap,Household,bar,730,0,2026-12-05,5,5,0,6
+Soap,Household,bar,730,0,2026-12-06,6,6,0,4
+Soap,Household,bar,730,0,2026-12-07,0,7,0,5
+Soap,Household,bar,730,0,2026-12-08,1,8,0,4
+Soap,Household,bar,730,0,2026-12-09,2,9,0,5
+Soap,Household,bar,730,0,2026-12-10,3,10,0,4
+Soap,Household,bar,730,0,2026-12-11,4,11,0,5
+Soap,Household,bar,730,0,2026-12-12,5,12,0,6
+Detergent 1kg,Household,pkt,730,0,2026-09-20,6,20,0,4
+Detergent 1kg,Household,pkt,730,0,2026-09-21,0,21,0,2
+Detergent 1kg,Household,pkt,730,0,2026-09-22,1,22,0,3
+Detergent 1kg,Household,pkt,730,0,2026-09-23,2,23,0,2
+Detergent 1kg,Household,pkt,730,0,2026-09-24,3,24,0,2
+Detergent 1kg,Household,pkt,730,0,2026-09-25,4,25,0,2
+Detergent 1kg,Household,pkt,730,0,2026-09-26,5,26,0,3
+Detergent 1kg,Household,pkt,730,0,2026-09-27,6,27,0,3
+Detergent 1kg,Household,pkt,730,0,2026-09-28,0,28,0,3
+Detergent 1kg,Household,pkt,730,0,2026-09-29,1,29,0,2
+Detergent 1kg,Household,pkt,730,0,2026-09-30,2,30,0,3
+Detergent 1kg,Household,pkt,730,0,2026-10-01,3,1,0,3
+Detergent 1kg,Household,pkt,730,0,2026-10-02,4,2,0,3
+Detergent 1kg,Household,pkt,730,0,2026-10-03,5,3,0,3
+Detergent 1kg,Household,pkt,730,0,2026-10-04,6,4,0,4
+Detergent 1kg,Household,pkt,730,0,2026-10-05,0,5,0,3
+Detergent 1kg,Household,pkt,730,0,2026-10-06,1,6,0,2
+Detergent 1kg,Household,pkt,730,0,2026-10-07,2,7,0,2
+Detergent 1kg,Household,pkt,730,0,2026-10-08,3,8,0,3
+Detergent 1kg,Household,pkt,730,0,2026-10-09,4,9,0,2
+Detergent 1kg,Household,pkt,730,0,2026-10-10,5,10,0,3
+Detergent 1kg,Household,pkt,730,0,2026-10-11,6,11,0,2
+Detergent 1kg,Household,pkt,730,0,2026-10-12,0,12,0,3
+Detergent 1kg,Household,pkt,730,0,2026-10-13,1,13,0,2
+Detergent 1kg,Household,pkt,730,0,2026-10-14,2,14,0,2
+Detergent 1kg,Household,pkt,730,0,2026-10-15,3,15,0,3
+Detergent 1kg,Household,pkt,730,0,2026-10-16,4,16,0,3
+Detergent 1kg,Household,pkt,730,0,2026-10-17,5,17,0,2
+Detergent 1kg,Household,pkt,730,0,2026-10-18,6,18,0,3
+Detergent 1kg,Household,pkt,730,0,2026-10-19,0,19,0,2
+Detergent 1kg,Household,pkt,730,0,2026-10-20,1,20,1,3
+Detergent 1kg,Household,pkt,730,0,2026-10-21,2,21,1,4
+Detergent 1kg,Household,pkt,730,0,2026-10-22,3,22,0,2
+Detergent 1kg,Household,pkt,730,0,2026-10-23,4,23,0,2
+Detergent 1kg,Household,pkt,730,0,2026-10-24,5,24,0,3
+Detergent 1kg,Household,pkt,730,0,2026-10-25,6,25,0,3
+Detergent 1kg,Household,pkt,730,0,2026-10-26,0,26,0,3
+Detergent 1kg,Household,pkt,730,0,2026-10-27,1,27,0,3
+Detergent 1kg,Household,pkt,730,0,2026-10-28,2,28,0,2
+Detergent 1kg,Household,pkt,730,0,2026-10-29,3,29,0,3
+Detergent 1kg,Household,pkt,730,0,2026-10-30,4,30,0,2
+Detergent 1kg,Household,pkt,730,0,2026-10-31,5,31,0,3
+Detergent 1kg,Household,pkt,730,0,2026-11-01,6,1,0,4
+Detergent 1kg,Household,pkt,730,0,2026-11-02,0,2,0,3
+Detergent 1kg,Household,pkt,730,0,2026-11-03,1,3,0,2
+Detergent 1kg,Household,pkt,730,0,2026-11-04,2,4,0,2
+Detergent 1kg,Household,pkt,730,0,2026-11-05,3,5,0,3
+Detergent 1kg,Household,pkt,730,0,2026-11-06,4,6,0,2
+Detergent 1kg,Household,pkt,730,0,2026-11-07,5,7,0,3
+Detergent 1kg,Household,pkt,730,0,2026-11-08,6,8,1,3
+Detergent 1kg,Household,pkt,730,0,2026-11-09,0,9,1,3
+Detergent 1kg,Household,pkt,730,0,2026-11-10,1,10,0,2
+Detergent 1kg,Household,pkt,730,0,2026-11-11,2,11,0,2
+Detergent 1kg,Household,pkt,730,0,2026-11-12,3,12,0,2
+Detergent 1kg,Household,pkt,730,0,2026-11-13,4,13,0,3
+Detergent 1kg,Household,pkt,730,0,2026-11-14,5,14,0,3
+Detergent 1kg,Household,pkt,730,0,2026-11-15,6,15,0,3
+Detergent 1kg,Household,pkt,730,0,2026-11-16,0,16,0,3
+Detergent 1kg,Household,pkt,730,0,2026-11-17,1,17,0,3
+Detergent 1kg,Household,pkt,730,0,2026-11-18,2,18,0,2
+Detergent 1kg,Household,pkt,730,0,2026-11-19,3,19,0,3
+Detergent 1kg,Household,pkt,730,0,2026-11-20,4,20,0,2
+Detergent 1kg,Household,pkt,730,0,2026-11-21,5,21,0,3
+Detergent 1kg,Household,pkt,730,0,2026-11-22,6,22,0,3
+Detergent 1kg,Household,pkt,730,0,2026-11-23,0,23,0,2
+Detergent 1kg,Household,pkt,730,0,2026-11-24,1,24,0,2
+Detergent 1kg,Household,pkt,730,0,2026-11-25,2,25,0,2
+Detergent 1kg,Household,pkt,730,0,2026-11-26,3,26,0,3
+Detergent 1kg,Household,pkt,730,0,2026-11-27,4,27,0,2
+Detergent 1kg,Household,pkt,730,0,2026-11-28,5,28,0,4
+Detergent 1kg,Household,pkt,730,0,2026-11-29,6,29,0,4
+Detergent 1kg,Household,pkt,730,0,2026-11-30,0,30,0,3
+Detergent 1kg,Household,pkt,730,0,2026-12-01,1,1,0,2
+Detergent 1kg,Household,pkt,730,0,2026-12-02,2,2,0,2
+Detergent 1kg,Household,pkt,730,0,2026-12-03,3,3,0,2
+Detergent 1kg,Household,pkt,730,0,2026-12-04,4,4,0,3
+Detergent 1kg,Household,pkt,730,0,2026-12-05,5,5,0,3
+Detergent 1kg,Household,pkt,730,0,2026-12-06,6,6,0,3
+Detergent 1kg,Household,pkt,730,0,2026-12-07,0,7,0,2
+Detergent 1kg,Household,pkt,730,0,2026-12-08,1,8,0,2
+Detergent 1kg,Household,pkt,730,0,2026-12-09,2,9,0,2
+Detergent 1kg,Household,pkt,730,0,2026-12-10,3,10,0,2
+Detergent 1kg,Household,pkt,730,0,2026-12-11,4,11,0,3
+Detergent 1kg,Household,pkt,730,0,2026-12-12,5,12,0,3
+Toothpaste 100g,Household,tube,730,0,2026-09-20,6,20,0,2
+Toothpaste 100g,Household,tube,730,0,2026-09-21,0,21,0,1
+Toothpaste 100g,Household,tube,730,0,2026-09-22,1,22,0,1
+Toothpaste 100g,Household,tube,730,0,2026-09-23,2,23,0,1
+Toothpaste 100g,Household,tube,730,0,2026-09-24,3,24,0,2
+Toothpaste 100g,Household,tube,730,0,2026-09-25,4,25,0,2
+Toothpaste 100g,Household,tube,730,0,2026-09-26,5,26,0,3
+Toothpaste 100g,Household,tube,730,0,2026-09-27,6,27,0,2
+Toothpaste 100g,Household,tube,730,0,2026-09-28,0,28,0,2
+Toothpaste 100g,Household,tube,730,0,2026-09-29,1,29,0,2
+Toothpaste 100g,Household,tube,730,0,2026-09-30,2,30,0,2
+Toothpaste 100g,Household,tube,730,0,2026-10-01,3,1,0,2
+Toothpaste 100g,Household,tube,730,0,2026-10-02,4,2,0,2
+Toothpaste 100g,Household,tube,730,0,2026-10-03,5,3,0,3
+Toothpaste 100g,Household,tube,730,0,2026-10-04,6,4,0,2
+Toothpaste 100g,Household,tube,730,0,2026-10-05,0,5,0,2
+Toothpaste 100g,Household,tube,730,0,2026-10-06,1,6,0,1
+Toothpaste 100g,Household,tube,730,0,2026-10-07,2,7,0,1
+Toothpaste 100g,Household,tube,730,0,2026-10-08,3,8,0,2
+Toothpaste 100g,Household,tube,730,0,2026-10-09,4,9,0,3
+Toothpaste 100g,Household,tube,730,0,2026-10-10,5,10,0,2
+Toothpaste 100g,Household,tube,730,0,2026-10-11,6,11,0,3
+Toothpaste 100g,Household,tube,730,0,2026-10-12,0,12,0,2
+Toothpaste 100g,Household,tube,730,0,2026-10-13,1,13,0,1
+Toothpaste 100g,Household,tube,730,0,2026-10-14,2,14,0,2
+Toothpaste 100g,Household,tube,730,0,2026-10-15,3,15,0,2
+Toothpaste 100g,Household,tube,730,0,2026-10-16,4,16,0,2
+Toothpaste 100g,Household,tube,730,0,2026-10-17,5,17,0,3
+Toothpaste 100g,Household,tube,730,0,2026-10-18,6,18,0,2
+Toothpaste 100g,Household,tube,730,0,2026-10-19,0,19,0,2
+Toothpaste 100g,Household,tube,730,0,2026-10-20,1,20,1,2
+Toothpaste 100g,Household,tube,730,0,2026-10-21,2,21,1,2
+Toothpaste 100g,Household,tube,730,0,2026-10-22,3,22,0,2
+Toothpaste 100g,Household,tube,730,0,2026-10-23,4,23,0,2
+Toothpaste 100g,Household,tube,730,0,2026-10-24,5,24,0,2
+Toothpaste 100g,Household,tube,730,0,2026-10-25,6,25,0,3
+Toothpaste 100g,Household,tube,730,0,2026-10-26,0,26,0,2
+Toothpaste 100g,Household,tube,730,0,2026-10-27,1,27,0,1
+Toothpaste 100g,Household,tube,730,0,2026-10-28,2,28,0,3
+Toothpaste 100g,Household,tube,730,0,2026-10-29,3,29,0,3
+Toothpaste 100g,Household,tube,730,0,2026-10-30,4,30,0,3
+Toothpaste 100g,Household,tube,730,0,2026-10-31,5,31,0,3
+Toothpaste 100g,Household,tube,730,0,2026-11-01,6,1,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-02,0,2,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-03,1,3,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-04,2,4,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-05,3,5,0,3
+Toothpaste 100g,Household,tube,730,0,2026-11-06,4,6,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-07,5,7,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-08,6,8,1,2
+Toothpaste 100g,Household,tube,730,0,2026-11-09,0,9,1,2
+Toothpaste 100g,Household,tube,730,0,2026-11-10,1,10,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-11,2,11,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-12,3,12,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-13,4,13,0,3
+Toothpaste 100g,Household,tube,730,0,2026-11-14,5,14,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-15,6,15,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-16,0,16,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-17,1,17,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-18,2,18,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-19,3,19,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-20,4,20,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-21,5,21,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-22,6,22,0,3
+Toothpaste 100g,Household,tube,730,0,2026-11-23,0,23,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-24,1,24,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-25,2,25,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-26,3,26,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-27,4,27,0,2
+Toothpaste 100g,Household,tube,730,0,2026-11-28,5,28,0,3
+Toothpaste 100g,Household,tube,730,0,2026-11-29,6,29,0,3
+Toothpaste 100g,Household,tube,730,0,2026-11-30,0,30,0,2
+Toothpaste 100g,Household,tube,730,0,2026-12-01,1,1,0,3
+Toothpaste 100g,Household,tube,730,0,2026-12-02,2,2,0,2
+Toothpaste 100g,Household,tube,730,0,2026-12-03,3,3,0,2
+Toothpaste 100g,Household,tube,730,0,2026-12-04,4,4,0,2
+Toothpaste 100g,Household,tube,730,0,2026-12-05,5,5,0,3
+Toothpaste 100g,Household,tube,730,0,2026-12-06,6,6,0,2
+Toothpaste 100g,Household,tube,730,0,2026-12-07,0,7,0,1
+Toothpaste 100g,Household,tube,730,0,2026-12-08,1,8,0,1
+Toothpaste 100g,Household,tube,730,0,2026-12-09,2,9,0,2
+Toothpaste 100g,Household,tube,730,0,2026-12-10,3,10,0,2
+Toothpaste 100g,Household,tube,730,0,2026-12-11,4,11,0,2
+Toothpaste 100g,Household,tube,730,0,2026-12-12,5,12,0,3
+Shampoo sachet,Household,pkt,365,0,2026-09-20,6,20,0,14
+Shampoo sachet,Household,pkt,365,0,2026-09-21,0,21,0,12
+Shampoo sachet,Household,pkt,365,0,2026-09-22,1,22,0,11
+Shampoo sachet,Household,pkt,365,0,2026-09-23,2,23,0,9
+Shampoo sachet,Household,pkt,365,0,2026-09-24,3,24,0,10
+Shampoo sachet,Household,pkt,365,0,2026-09-25,4,25,0,12
+Shampoo sachet,Household,pkt,365,0,2026-09-26,5,26,0,15
+Shampoo sachet,Household,pkt,365,0,2026-09-27,6,27,0,15
+Shampoo sachet,Household,pkt,365,0,2026-09-28,0,28,0,15
+Shampoo sachet,Household,pkt,365,0,2026-09-29,1,29,0,12
+Shampoo sachet,Household,pkt,365,0,2026-09-30,2,30,0,15
+Shampoo sachet,Household,pkt,365,0,2026-10-01,3,1,0,14
+Shampoo sachet,Household,pkt,365,0,2026-10-02,4,2,0,14
+Shampoo sachet,Household,pkt,365,0,2026-10-03,5,3,0,17
+Shampoo sachet,Household,pkt,365,0,2026-10-04,6,4,0,18
+Shampoo sachet,Household,pkt,365,0,2026-10-05,0,5,0,13
+Shampoo sachet,Household,pkt,365,0,2026-10-06,1,6,0,10
+Shampoo sachet,Household,pkt,365,0,2026-10-07,2,7,0,13
+Shampoo sachet,Household,pkt,365,0,2026-10-08,3,8,0,13
+Shampoo sachet,Household,pkt,365,0,2026-10-09,4,9,0,15
+Shampoo sachet,Household,pkt,365,0,2026-10-10,5,10,0,10
+Shampoo sachet,Household,pkt,365,0,2026-10-11,6,11,0,14
+Shampoo sachet,Household,pkt,365,0,2026-10-12,0,12,0,11
+Shampoo sachet,Household,pkt,365,0,2026-10-13,1,13,0,11
+Shampoo sachet,Household,pkt,365,0,2026-10-14,2,14,0,10
+Shampoo sachet,Household,pkt,365,0,2026-10-15,3,15,0,11
+Shampoo sachet,Household,pkt,365,0,2026-10-16,4,16,0,14
+Shampoo sachet,Household,pkt,365,0,2026-10-17,5,17,0,14
+Shampoo sachet,Household,pkt,365,0,2026-10-18,6,18,0,13
+Shampoo sachet,Household,pkt,365,0,2026-10-19,0,19,0,15
+Shampoo sachet,Household,pkt,365,0,2026-10-20,1,20,1,13
+Shampoo sachet,Household,pkt,365,0,2026-10-21,2,21,1,11
+Shampoo sachet,Household,pkt,365,0,2026-10-22,3,22,0,13
+Shampoo sachet,Household,pkt,365,0,2026-10-23,4,23,0,11
+Shampoo sachet,Household,pkt,365,0,2026-10-24,5,24,0,16
+Shampoo sachet,Household,pkt,365,0,2026-10-25,6,25,0,15
+Shampoo sachet,Household,pkt,365,0,2026-10-26,0,26,0,12
+Shampoo sachet,Household,pkt,365,0,2026-10-27,1,27,0,12
+Shampoo sachet,Household,pkt,365,0,2026-10-28,2,28,0,11
+Shampoo sachet,Household,pkt,365,0,2026-10-29,3,29,0,13
+Shampoo sachet,Household,pkt,365,0,2026-10-30,4,30,0,14
+Shampoo sachet,Household,pkt,365,0,2026-10-31,5,31,0,16
+Shampoo sachet,Household,pkt,365,0,2026-11-01,6,1,0,17
+Shampoo sachet,Household,pkt,365,0,2026-11-02,0,2,0,6
+Shampoo sachet,Household,pkt,365,0,2026-11-03,1,3,0,14
+Shampoo sachet,Household,pkt,365,0,2026-11-04,2,4,0,10
+Shampoo sachet,Household,pkt,365,0,2026-11-05,3,5,0,15
+Shampoo sachet,Household,pkt,365,0,2026-11-06,4,6,0,14
+Shampoo sachet,Household,pkt,365,0,2026-11-07,5,7,0,14
+Shampoo sachet,Household,pkt,365,0,2026-11-08,6,8,1,15
+Shampoo sachet,Household,pkt,365,0,2026-11-09,0,9,1,13
+Shampoo sachet,Household,pkt,365,0,2026-11-10,1,10,0,11
+Shampoo sachet,Household,pkt,365,0,2026-11-11,2,11,0,10
+Shampoo sachet,Household,pkt,365,0,2026-11-12,3,12,0,10
+Shampoo sachet,Household,pkt,365,0,2026-11-13,4,13,0,10
+Shampoo sachet,Household,pkt,365,0,2026-11-14,5,14,0,16
+Shampoo sachet,Household,pkt,365,0,2026-11-15,6,15,0,15
+Shampoo sachet,Household,pkt,365,0,2026-11-16,0,16,0,14
+Shampoo sachet,Household,pkt,365,0,2026-11-17,1,17,0,11
+Shampoo sachet,Household,pkt,365,0,2026-11-18,2,18,0,11
+Shampoo sachet,Household,pkt,365,0,2026-11-19,3,19,0,11
+Shampoo sachet,Household,pkt,365,0,2026-11-20,4,20,0,13
+Shampoo sachet,Household,pkt,365,0,2026-11-21,5,21,0,16
+Shampoo sachet,Household,pkt,365,0,2026-11-22,6,22,0,16
+Shampoo sachet,Household,pkt,365,0,2026-11-23,0,23,0,11
+Shampoo sachet,Household,pkt,365,0,2026-11-24,1,24,0,10
+Shampoo sachet,Household,pkt,365,0,2026-11-25,2,25,0,14
+Shampoo sachet,Household,pkt,365,0,2026-11-26,3,26,0,12
+Shampoo sachet,Household,pkt,365,0,2026-11-27,4,27,0,13
+Shampoo sachet,Household,pkt,365,0,2026-11-28,5,28,0,19
+Shampoo sachet,Household,pkt,365,0,2026-11-29,6,29,0,21
+Shampoo sachet,Household,pkt,365,0,2026-11-30,0,30,0,15
+Shampoo sachet,Household,pkt,365,0,2026-12-01,1,1,0,12
+Shampoo sachet,Household,pkt,365,0,2026-12-02,2,2,0,19
+Shampoo sachet,Household,pkt,365,0,2026-12-03,3,3,0,15
+Shampoo sachet,Household,pkt,365,0,2026-12-04,4,4,0,16
+Shampoo sachet,Household,pkt,365,0,2026-12-05,5,5,0,16
+Shampoo sachet,Household,pkt,365,0,2026-12-06,6,6,0,12
+Shampoo sachet,Household,pkt,365,0,2026-12-07,0,7,0,10
+Shampoo sachet,Household,pkt,365,0,2026-12-08,1,8,0,12
+Shampoo sachet,Household,pkt,365,0,2026-12-09,2,9,0,12
+Shampoo sachet,Household,pkt,365,0,2026-12-10,3,10,0,11
+Shampoo sachet,Household,pkt,365,0,2026-12-11,4,11,0,10
+Shampoo sachet,Household,pkt,365,0,2026-12-12,5,12,0,11
