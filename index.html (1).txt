@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b7a5a">
+<title>Restock</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+html{overflow-x:hidden}
+body{overflow-x:hidden;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#f4f6f8;color:#11181f;
+     font-size:16px;line-height:1.35;padding-bottom:76px}
+.hd{background:#0b7a5a;color:#fff;padding:18px 16px 20px}
+.hd h1{margin:0;font-size:19px;font-weight:650;letter-spacing:-.2px}
+.hd .sub{margin-top:3px;font-size:13px;opacity:.85}
+.wrap{padding:0 12px;margin-top:-10px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.card{background:#fff;border-radius:14px;padding:12px 10px;box-shadow:0 1px 2px rgba(16,24,40,.07)}
+.card .n{font-size:21px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:700;letter-spacing:-.6px;line-height:1.1}
+.card .l{font-size:11px;color:#63707d;margin-top:4px;line-height:1.25}
+.card.acc .n{color:#0b7a5a}
+.card.warn .n{color:#b25e00}
+.card.bad .n{color:#c62828}
+.sec{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#63707d;margin:20px 4px 8px}
+.list{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 2px rgba(16,24,40,.07)}
+.row{display:flex;align-items:center;gap:10px;padding:13px 14px;border-bottom:1px solid #eef1f4;cursor:pointer}
+.row:last-child{border-bottom:none}
+.row:active{background:#f7f9fa}
+.row .grow{flex:1;min-width:0}
+.row .nm{font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .rs{font-size:12.5px;color:#63707d;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qty{text-align:right;flex-shrink:0}
+.qty b{font-size:18px;font-weight:700;letter-spacing:-.4px}
+.qty span{display:block;font-size:10.5px;color:#8a97a3;margin-top:1px}
+.dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.d-ok{background:#c9d2da}.d-stockout{background:#e53935}.d-wastage{background:#f0a020}
+.pill{font-size:10px;font-weight:700;padding:2px 6px;border-radius:5px;letter-spacing:.02em}
+.p-stockout{background:#fdeceb;color:#c62828}
+.p-wastage{background:#fff4e0;color:#b25e00}
+.legend{display:flex;gap:14px;margin:10px 4px 0;font-size:11.5px;color:#63707d}
+.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
+.note{font-size:12px;color:#8a97a3;margin:14px 4px 0;line-height:1.45}
+.nav{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);
+     border-top:1px solid #e6eaee;display:flex;padding:6px 0 calc(6px + env(safe-area-inset-bottom))}
+.nav button{flex:1;background:none;border:none;font-family:inherit;font-size:11px;font-weight:600;color:#8a97a3;
+            padding:6px 0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px}
+.nav button.on{color:#0b7a5a}
+.nav svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.sheet{position:fixed;inset:0;background:#f4f6f8;z-index:20;overflow-y:auto;display:none}
+.sheet.on{display:block}
+.sh-hd{position:sticky;top:0;background:#f4f6f8;padding:12px 12px 8px;display:flex;align-items:center;gap:10px;z-index:2}
+.back{background:#fff;border:none;border-radius:10px;width:34px;height:34px;display:flex;align-items:center;justify-content:center;
+      box-shadow:0 1px 2px rgba(16,24,40,.08);cursor:pointer;font-size:17px;color:#11181f}
+.sh-hd h2{margin:0;font-size:16px;font-weight:650;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chart{background:#fff;border-radius:14px;padding:14px 12px 10px;box-shadow:0 1px 2px rgba(16,24,40,.07);margin:0 12px}
+.chart .t{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#63707d;margin-bottom:10px}
+.bars{display:flex;align-items:flex-end;gap:3px;height:96px}
+.bars .b{flex:1;background:#dfe5ea;border-radius:3px 3px 0 0;min-height:2px}
+.bars .b.f{background:#0b7a5a}
+.axis{display:flex;justify-content:space-between;font-size:10px;color:#8a97a3;margin-top:6px}
+.kv{background:#fff;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.07);margin:10px 12px;overflow:hidden}
+.kv .k{display:flex;justify-content:space-between;padding:11px 14px;border-bottom:1px solid #eef1f4;font-size:14px}
+.kv .k:last-child{border-bottom:none}
+.kv .k span:first-child{color:#63707d}
+.kv .k span:last-child{font-weight:600}
+.big{font-size:15px;padding:14px;background:#fff;border-radius:14px;margin:10px 12px;box-shadow:0 1px 2px rgba(16,24,40,.07)}
+.big b{color:#0b7a5a}
+.mrow{display:flex;align-items:center;gap:10px;padding:13px 14px;border-bottom:1px solid #eef1f4}
+.mrow:last-child{border-bottom:none}
+.mrow .grow{flex:1;min-width:0}
+.mrow .nm{font-weight:600;font-size:15px}
+.mrow .rs{font-size:12.5px;color:#63707d;margin-top:2px}
+</style>
+</head>
+<body>
+
+<div class="hd">
+  <h1 id="shop">Restock</h1>
+  <div class="sub" id="sub"></div>
+</div>
+
+<div class="wrap">
+  <div class="cards">
+    <div class="card acc"><div class="n" id="c1">0</div><div class="l">units to order</div></div>
+    <div class="card warn"><div class="n" id="c2">0</div><div class="l">expiry risk</div></div>
+    <div class="card bad"><div class="n" id="c3">0</div><div class="l">will run out</div></div>
+  </div>
+</div>
+
+<div id="view-order">
+  <div class="sec" style="margin-left:16px;margin-right:16px">Order today</div>
+  <div class="wrap"><div class="list" id="orderList"></div></div>
+</div>
+
+<div id="view-risk" style="display:none">
+  <div class="sec" style="margin-left:16px">Expiring before they sell</div>
+  <div class="wrap"><div class="list" id="riskWaste"></div></div>
+  <div class="sec" style="margin-left:16px">Running out this week</div>
+  <div class="wrap"><div class="list" id="riskStock"></div></div>
+</div>
+
+<div id="view-model" style="display:none">
+  <div class="sec" style="margin-left:16px">How the forecast is made</div>
+  <div class="big" id="method"></div>
+  <div class="sec" style="margin-left:16px">Last 7 days held out</div>
+  <div class="wrap"><div class="list" id="metrics"></div></div>
+  <div class="note" style="margin:14px 16px 0" id="demoNote"></div>
+</div>
+
+<div class="sheet" id="sheet">
+  <div class="sh-hd"><button class="back" id="backBtn">&#8249;</button><h2 id="shTitle"></h2></div>
+  <div id="shBody"></div>
+</div>
+
+<div class="nav">
+  <button class="on" data-v="order">
+    <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h12"/></svg>Order</button>
+  <button data-v="risk">
+    <svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/><path d="M12 9v4M12 16.5v.5"/></svg>Risk</button>
+  <button data-v="model">
+    <svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16"/><path d="M8 15l3-4 3 2 4-6"/></svg>Model</button>
+</div>
+
+<script>
+var D = {"shop":"Sri Lakshmi Stores, Thaiyur","date":"2026-12-12","summary":{"waste_units":36,"waste_value":1275,"stockout_items":4,"order_units":228},"items":[{"item":"Milk 500ml","category":"Dairy","unit":"pkt","shelf_days":2,"perishable":1,"price":30,"history":[34,30,29,21,25,25,31,28,24,23,27,33,24,31,44,21,26,29,36,36,36,33,26,29,22,23,28,30],"daily_forecast":[33.8,28.3,29.1,27.2,26.8,35.7,33.4],"week_forecast":214.3,"stock_on_hand":22,"order_qty":40,"wasted_units":0,"waste_value":0,"reason":"sells about 27 a day, only 22 left, 36 on Fri","risk":"stockout","cover_days":2},{"item":"Curd 200g","category":"Dairy","unit":"pkt","shelf_days":5,"perishable":1,"price":25,"history":[17,10,10,9,9,9,15,14,13,10,9,11,12,15,15,12,9,11,16,12,13,15,14,8,10,9,8,14],"daily_forecast":[13.2,11.1,8.9,8.9,9.3,9.5,12.3],"week_forecast":73.2,"stock_on_hand":72,"order_qty":0,"wasted_units":21,"waste_value":525,"reason":"21 will expire before they sell, Rs 525 lost","risk":"wastage","cover_days":5},{"item":"Paneer 200g","category":"Dairy","unit":"pkt","shelf_days":4,"perishable":1,"price":90,"history":[5,4,3,3,3,4,5,5,4,4,5,3,5,5,6,4,4,5,5,5,6,6,4,2,3,3,2,4],"daily_forecast":[5.2,3.9,3.6,3.5,3.7,4.1,4.7],"week_forecast":28.7,"stock_on_hand":3,"order_qty":13,"wasted_units":0,"waste_value":0,"reason":"sells about 3 a day, only 3 left, 5 on Sun","risk":"stockout","cover_days":4},{"item":"Butter 100g","category":"Dairy","unit":"pkt","shelf_days":30,"perishable":0,"price":60,"history":[3,2,2,2,2,2,2,3,2,2,2,3,2,3,4,2,2,3,3,2,3,4,2,2,2,2,2,2],"daily_forecast":[2.8,2.2,2.0,2.0,2.2,2.2,2.6],"week_forecast":16.0,"stock_on_hand":27,"order_qty":0,"wasted_units":0,"waste_value":0,"reason":"sells about 2 a day, 3 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Bread 400g","category":"Bakery","unit":"loaf","shelf_days":3,"perishable":1,"price":45,"history":[14,10,13,12,13,15,11,15,14,12,11,16,16,14,17,17,15,10,18,18,23,16,13,10,17,12,17,14],"daily_forecast":[15.4,13.1,12.2,12.2,12.9,12.9,16.0],"week_forecast":94.7,"stock_on_hand":10,"order_qty":31,"wasted_units":0,"waste_value":0,"reason":"sells about 14 a day, only 10 left, 16 on Sat","risk":"stockout","cover_days":3},{"item":"Bun pack","category":"Bakery","unit":"pkt","shelf_days":2,"perishable":1,"price":25,"history":[8,5,8,6,7,7,8,9,9,5,5,6,6,11,12,7,6,7,10,5,11,8,8,5,6,5,6,10],"daily_forecast":[8.2,6.9,6.6,6.5,6.7,6.9,7.5],"week_forecast":49.3,"stock_on_hand":14,"order_qty":1,"wasted_units":0,"waste_value":0,"reason":"sells about 7 a day, 8 on Sun, stock is healthy","risk":"ok","cover_days":2},{"item":"Eggs 6s","category":"Dairy","unit":"pkt","shelf_days":7,"perishable":1,"price":60,"history":[11,9,9,9,9,7,11,14,11,8,6,11,10,7,14,8,8,9,13,11,13,15,12,8,8,7,8,11],"daily_forecast":[12.0,7.8,8.1,8.5,8.7,9.3,11.0],"week_forecast":65.4,"stock_on_hand":30,"order_qty":35,"wasted_units":0,"waste_value":0,"reason":"sells about 10 a day, 12 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Banana 1kg","category":"Produce","unit":"kg","shelf_days":3,"perishable":1,"price":50,"history":[11,8,7,6,8,7,10,8,6,7,6,8,9,8,11,8,9,7,8,10,14,12,7,7,8,7,6,8],"daily_forecast":[7.9,6.3,5.8,6.2,6.6,6.8,7.4],"week_forecast":47.0,"stock_on_hand":35,"order_qty":0,"wasted_units":15,"waste_value":750,"reason":"15 will expire before they sell, Rs 750 lost","risk":"wastage","cover_days":3},{"item":"Tomato 1kg","category":"Produce","unit":"kg","shelf_days":5,"perishable":1,"price":40,"history":[6,5,4,5,6,4,7,6,6,5,5,6,6,7,6,7,9,9,8,8,8,10,6,5,5,6,6,7],"daily_forecast":[7.0,5.7,5.3,5.5,5.4,5.7,6.4],"week_forecast":41.0,"stock_on_hand":6,"order_qty":23,"wasted_units":0,"waste_value":0,"reason":"sells about 6 a day, only 6 left, 7 on Sun","risk":"stockout","cover_days":5},{"item":"Onion 1kg","category":"Produce","unit":"kg","shelf_days":14,"perishable":0,"price":35,"history":[10,8,6,9,8,7,7,10,8,6,8,8,10,9,12,11,13,8,9,9,13,8,8,7,6,6,8,6],"daily_forecast":[10.2,7.4,6.9,7.2,7.4,8.3,9.2],"week_forecast":56.6,"stock_on_hand":56,"order_qty":1,"wasted_units":0,"waste_value":0,"reason":"sells about 7 a day, 10 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Atta 5kg","category":"Staples","unit":"bag","shelf_days":180,"perishable":0,"price":250,"history":[4,3,3,2,4,4,5,4,4,3,3,4,3,5,4,4,4,3,4,4,4,4,3,2,3,3,3,4],"daily_forecast":[4.5,3.8,3.4,3.3,3.5,3.8,4.4],"week_forecast":26.7,"stock_on_hand":31,"order_qty":0,"wasted_units":0,"waste_value":0,"reason":"sells about 3 a day, 4 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Rice 5kg","category":"Staples","unit":"bag","shelf_days":180,"perishable":0,"price":300,"history":[3,2,2,3,3,3,3,3,3,3,3,3,3,3,4,3,3,3,3,3,4,4,2,3,3,3,3,3],"daily_forecast":[3.7,2.9,2.7,2.8,2.8,2.9,3.4],"week_forecast":21.2,"stock_on_hand":27,"order_qty":0,"wasted_units":0,"waste_value":0,"reason":"sells about 3 a day, 4 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Toor dal 1kg","category":"Staples","unit":"pkt","shelf_days":180,"perishable":0,"price":180,"history":[4,2,3,3,4,5,5,4,4,4,3,3,4,3,6,2,3,4,4,4,5,4,4,2,3,3,4,4],"daily_forecast":[4.3,3.6,3.4,3.4,3.6,3.6,4.1],"week_forecast":26.0,"stock_on_hand":27,"order_qty":0,"wasted_units":0,"waste_value":0,"reason":"sells about 3 a day, 4 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Sugar 1kg","category":"Staples","unit":"pkt","shelf_days":365,"perishable":0,"price":50,"history":[6,5,3,3,4,4,5,5,6,3,4,4,5,6,6,4,3,4,5,5,5,5,4,4,4,4,3,4],"daily_forecast":[5.0,3.9,3.4,3.4,3.6,3.8,4.5],"week_forecast":27.6,"stock_on_hand":44,"order_qty":0,"wasted_units":0,"waste_value":0,"reason":"sells about 4 a day, 5 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Sunflower oil 1L","category":"Staples","unit":"btl","shelf_days":365,"perishable":0,"price":150,"history":[5,4,3,3,2,3,4,4,4,3,2,4,4,4,5,4,4,2,3,3,4,4,4,3,2,4,3,3],"daily_forecast":[3.9,3.2,2.9,3.0,3.1,3.1,3.6],"week_forecast":22.8,"stock_on_hand":30,"order_qty":0,"wasted_units":0,"waste_value":0,"reason":"sells about 3 a day, 4 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Tea powder 250g","category":"Beverages","unit":"pkt","shelf_days":365,"perishable":0,"price":130,"history":[5,2,3,3,4,4,4,4,5,4,3,4,3,5,8,5,5,4,4,5,4,4,4,4,4,4,3,3],"daily_forecast":[4.2,3.5,3.0,3.0,3.2,3.3,3.9],"week_forecast":24.1,"stock_on_hand":37,"order_qty":0,"wasted_units":0,"waste_value":0,"reason":"sells about 4 a day, 4 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Coffee 50g","category":"Beverages","unit":"pkt","shelf_days":365,"perishable":0,"price":200,"history":[1,1,1,1,1,1,2,2,2,2,1,2,1,2,2,1,1,1,2,2,2,2,1,1,1,2,2,2],"daily_forecast":[2.4,1.8,1.5,1.7,2.0,2.0,2.3],"week_forecast":13.7,"stock_on_hand":22,"order_qty":0,"wasted_units":0,"waste_value":0,"reason":"sells about 2 a day, 2 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Cold drink 750ml","category":"Beverages","unit":"btl","shelf_days":120,"perishable":0,"price":40,"history":[9,9,7,9,11,9,10,11,7,6,6,8,9,12,12,9,7,11,10,13,13,14,8,8,10,6,10,12],"daily_forecast":[11.3,9.1,8.2,7.7,8.8,8.3,9.4],"week_forecast":62.8,"stock_on_hand":68,"order_qty":0,"wasted_units":0,"waste_value":0,"reason":"sells about 10 a day, 11 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Water 1L","category":"Beverages","unit":"btl","shelf_days":180,"perishable":0,"price":20,"history":[15,11,9,13,10,9,12,17,12,10,9,12,9,12,19,12,13,15,14,14,22,16,11,11,11,9,11,13],"daily_forecast":[14.7,12.7,11.0,11.1,11.3,11.5,13.0],"week_forecast":85.3,"stock_on_hand":70,"order_qty":15,"wasted_units":0,"waste_value":0,"reason":"sells about 12 a day, 15 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Juice 200ml","category":"Beverages","unit":"pkt","shelf_days":90,"perishable":0,"price":20,"history":[8,5,5,4,5,5,6,4,6,4,4,5,6,7,6,5,6,6,5,6,6,7,6,4,6,5,5,7],"daily_forecast":[6.3,5.4,4.8,4.9,5.1,5.3,5.7],"week_forecast":37.5,"stock_on_hand":11,"order_qty":26,"wasted_units":0,"waste_value":0,"reason":"sells about 6 a day, 6 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Biscuits","category":"Snacks","unit":"pkt","shelf_days":120,"perishable":0,"price":30,"history":[21,12,11,18,12,13,16,15,17,16,12,11,19,22,24,19,13,15,13,14,23,16,20,13,12,15,18,18],"daily_forecast":[16.8,13.8,12.0,12.2,12.7,14.1,16.5],"week_forecast":98.1,"stock_on_hand":128,"order_qty":0,"wasted_units":0,"waste_value":0,"reason":"sells about 16 a day, 17 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Chips","category":"Snacks","unit":"pkt","shelf_days":90,"perishable":0,"price":20,"history":[13,7,10,10,8,8,11,12,8,9,6,9,10,12,14,8,11,10,9,9,11,13,8,8,10,10,12,10],"daily_forecast":[9.7,6.9,6.2,5.8,5.8,6.2,8.3],"week_forecast":48.9,"stock_on_hand":51,"order_qty":0,"wasted_units":0,"waste_value":0,"reason":"sells about 10 a day, 10 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Namkeen 200g","category":"Snacks","unit":"pkt","shelf_days":60,"perishable":0,"price":50,"history":[7,4,4,5,4,5,5,9,6,5,5,7,6,7,8,6,7,6,8,5,8,6,7,4,5,5,6,5],"daily_forecast":[6.3,5.1,4.5,4.7,4.8,5.2,5.7],"week_forecast":36.3,"stock_on_hand":33,"order_qty":3,"wasted_units":0,"waste_value":0,"reason":"sells about 5 a day, 6 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Chocolate","category":"Snacks","unit":"bar","shelf_days":180,"perishable":0,"price":20,"history":[8,7,5,7,7,10,8,6,6,6,5,7,8,10,10,7,9,7,7,7,9,10,5,6,7,6,7,7],"daily_forecast":[7.6,6.1,5.4,5.5,5.8,6.0,6.9],"week_forecast":43.3,"stock_on_hand":62,"order_qty":0,"wasted_units":0,"waste_value":0,"reason":"sells about 7 a day, 8 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Soap","category":"Household","unit":"bar","shelf_days":730,"perishable":0,"price":45,"history":[5,4,3,5,3,6,6,5,4,5,5,4,5,7,7,7,5,6,4,7,6,4,5,4,5,4,5,6],"daily_forecast":[5.4,4.5,3.8,4.0,4.1,4.6,5.2],"week_forecast":31.6,"stock_on_hand":57,"order_qty":0,"wasted_units":0,"waste_value":0,"reason":"sells about 5 a day, 5 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Detergent 1kg","category":"Household","unit":"pkt","shelf_days":730,"perishable":0,"price":120,"history":[3,3,3,2,3,2,3,3,2,2,2,3,2,4,4,3,2,2,2,3,3,3,2,2,2,2,3,3],"daily_forecast":[3.2,2.6,2.4,2.4,2.5,2.6,3.1],"week_forecast":18.8,"stock_on_hand":34,"order_qty":0,"wasted_units":0,"waste_value":0,"reason":"sells about 2 a day, 3 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Toothpaste 100g","category":"Household","unit":"tube","shelf_days":730,"perishable":0,"price":95,"history":[2,2,2,2,2,2,2,3,2,2,2,2,2,3,3,2,3,2,2,2,3,2,1,1,2,2,2,3],"daily_forecast":[2.9,2.2,1.8,2.0,2.1,2.4,2.8],"week_forecast":16.2,"stock_on_hand":20,"order_qty":0,"wasted_units":0,"waste_value":0,"reason":"sells about 2 a day, 3 on Sun, stock is healthy","risk":"ok","cover_days":7},{"item":"Shampoo sachet","category":"Household","unit":"pkt","shelf_days":365,"perishable":0,"price":2,"history":[15,14,11,11,11,13,16,16,11,10,14,12,13,19,21,15,12,19,15,16,16,12,10,12,12,11,10,11],"daily_forecast":[14.3,12.0,10.5,10.8,11.2,11.8,14.1],"week_forecast":84.7,"stock_on_hand":45,"order_qty":40,"wasted_units":0,"waste_value":0,"reason":"sells about 11 a day, 14 on Sun, stock is healthy","risk":"ok","cover_days":7}],"metrics":{"holdout_days":7,"model_mae":1.214,"naive_mae":2.0,"model_wape":16.65,"naive_wape":27.43}};
+
+function el(id){return document.getElementById(id)}
+function money(n){return 'Rs ' + n.toLocaleString('en-IN')}
+
+el('shop').textContent = D.shop;
+var dd = new Date(D.date + 'T00:00:00');
+el('sub').textContent = 'Today, ' + dd.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'short'});
+
+el('c1').textContent = D.summary.order_units;
+el('c2').textContent = money(D.summary.waste_value);
+el('c3').textContent = D.summary.stockout_items;
+
+var ORDER = D.items.slice().filter(function(i){return i.order_qty > 0})
+  .sort(function(a,b){ return b.order_qty - a.order_qty });
+
+function rowHTML(it){
+  var pill = it.risk === 'stockout' ? '<span class="pill p-stockout">runs out</span>'
+           : it.risk === 'wastage'  ? '<span class="pill p-wastage">expiring</span>' : '';
+  var right = it.order_qty > 0
+    ? '<div class="qty"><b>' + it.order_qty + '</b><span>' + it.unit + '</span></div>'
+    : '<div class="qty"><b>' + it.wasted_units + '</b><span>wasted</span></div>';
+  return '<div class="row" data-item="' + it.item.replace(/"/g,'&quot;') + '">'
+    + '<div class="dot d-' + it.risk + '"></div>'
+    + '<div class="grow"><div class="nm">' + it.item + ' ' + pill + '</div>'
+    + '<div class="rs">' + it.reason + '</div></div>' + right + '</div>';
+}
+
+el('orderList').innerHTML = ORDER.map(rowHTML).join('');
+
+var waste = D.items.filter(function(i){return i.risk === 'wastage'});
+var stock = D.items.filter(function(i){return i.risk === 'stockout'});
+el('riskWaste').innerHTML = waste.length ? waste.map(rowHTML).join('') : '<div class="row"><div class="grow"><div class="rs">Nothing expiring this week.</div></div></div>';
+el('riskStock').innerHTML = stock.map(rowHTML).join('');
+
+var M = D.metrics;
+el('method').innerHTML = 'For every item it learns the shop&rsquo;s own pattern: weekday vs weekend, festivals, payday, and how fast that item spoils. It then forecasts the next 7 days one day at a time and turns that into an order quantity, minus what is already on the shelf.<br><br>No averages, no fixed reorder levels. <b>It learns from the shop&rsquo;s own bills.</b>';
+
+el('metrics').innerHTML =
+  '<div class="mrow"><div class="grow"><div class="nm">Restock model</div><div class="rs">mean absolute error, units per item per day</div></div><div class="qty"><b>' + M.model_mae.toFixed(2) + '</b></div></div>'
++ '<div class="mrow"><div class="grow"><div class="nm">Weekly-pattern baseline</div><div class="rs">the usual way shops reorder</div></div><div class="qty"><b>' + M.naive_mae.toFixed(2) + '</b></div></div>'
++ '<div class="mrow"><div class="grow"><div class="nm">Error on weekly totals</div><div class="rs">WAPE, model vs baseline</div></div><div class="qty"><b>' + M.model_wape.toFixed(1) + '%</b><span>vs ' + M.naive_wape.toFixed(1) + '%</span></div></div>';
+
+el('demoNote').innerHTML = 'Demo build running on 84 days of seeded shop data from a kirana in Thaiyur. The model code is the same one that runs on a real shop\u2019s bills.';
+
+function bars(it){
+  var h = it.history, f = it.daily_forecast;
+  var all = h.concat(f), max = Math.max.apply(null, all) || 1;
+  var s = '<div class="bars">';
+  h.forEach(function(v){ s += '<div class="b" style="height:' + Math.max(2,(v/max)*100) + '%"></div>'; });
+  f.forEach(function(v){ s += '<div class="b f" style="height:' + Math.max(2,(v/max)*100) + '%"></div>'; });
+  s += '</div><div class="axis"><span>28 days ago</span><span>today</span><span>+7</span></div>';
+  return s;
+}
+
+function openItem(name){
+  var it = D.items.filter(function(i){return i.item === name})[0];
+  if(!it) return;
+  el('shTitle').textContent = it.item;
+  var verdict, action;
+  if (it.risk === 'stockout') { verdict = 'Runs out in ' + it.cover_days + ' days.'; action = ' <b>Order ' + it.order_qty + ' ' + it.unit + '</b>'; }
+  else if (it.risk === 'wastage') { verdict = 'Rs ' + it.waste_value + ' will expire before it sells.'; action = ' <b>Do not reorder today.</b>'; }
+  else if (it.order_qty > 0) { verdict = 'Stock lasts ' + it.cover_days + ' days.'; action = ' <b>Order ' + it.order_qty + ' ' + it.unit + '</b>'; }
+  else { verdict = 'Stock is fine for the week.'; action = ' <b>Nothing to order.</b>'; }
+  el('shBody').innerHTML =
+    '<div class="big">' + verdict + action + '</div>'
+    + '<div class="chart"><div class="t">Last 28 days and next 7</div>' + bars(it) + '</div>'
+    + '<div class="legend" style="margin-left:24px"><span><i style="background:#dfe5ea"></i>sold</span><span><i style="background:#0b7a5a"></i>forecast</span></div>'
+    + '<div class="kv">'
+    + '<div class="k"><span>On the shelf</span><span>' + it.stock_on_hand + ' ' + it.unit + '</span></div>'
+    + '<div class="k"><span>Forecast, next ' + it.cover_days + (it.cover_days === 1 ? ' day' : ' days') + '</span><span>' + Math.round(it.daily_forecast.slice(0, it.cover_days).reduce(function(a,b){return a+b},0)) + ' ' + it.unit + '</span></div>'
+    + '<div class="k"><span>Order</span><span>' + it.order_qty + ' ' + it.unit + '</span></div>'
+    + '<div class="k"><span>Category</span><span>' + it.category + '</span></div>'
+    + '<div class="k"><span>Price</span><span>' + money(it.price) + '</span></div>'
+    + '<div class="k"><span>Lasts</span><span>' + it.shelf_days + ' days</span></div>'
+    + '</div><div style="height:20px"></div>';
+  el('sheet').classList.add('on');
+  el('sheet').scrollTop = 0;
+}
+
+document.addEventListener('click', function(e){
+  var r = e.target.closest('.row[data-item]');
+  if(r) openItem(r.getAttribute('data-item'));
+});
+el('backBtn').addEventListener('click', function(){ el('sheet').classList.remove('on'); });
+
+document.querySelectorAll('.nav button').forEach(function(b){
+  b.addEventListener('click', function(){
+    document.querySelectorAll('.nav button').forEach(function(x){x.classList.remove('on')});
+    b.classList.add('on');
+    var v = b.getAttribute('data-v');
+    el('view-order').style.display = v === 'order' ? '' : 'none';
+    el('view-risk').style.display  = v === 'risk'  ? '' : 'none';
+    el('view-model').style.display = v === 'model' ? '' : 'none';
+    window.scrollTo(0,0);
+  });
+});
+</script>
+</body>
+</html>
